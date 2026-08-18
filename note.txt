@@ -1,0 +1,18 @@
+folder creation - src
+		- dist
+
+in src -
+	input.css 3 contents:-
+	@tailwind base;
+	@tailwind components;
+	@tailwind utilities;
+
+in dist -
+	index.html and boiler code
+
+command - npx tailwindcss init
+command - npx tailwindcss -i ./src/input.css -o ./src/output.css
+
+continue execute command - npx tailwindcss -i ./src/input.css -o ./src/output.css --watch
+
+search,understand and use

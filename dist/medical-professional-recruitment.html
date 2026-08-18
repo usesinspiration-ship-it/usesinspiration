@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="google-site-verification" content="6r4iwmYIDyOd7f_YYz6Hxfh1EQjsNwzSrkuTQvSWVwU" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medical Professional Recruitment</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="shortcut icon" href="./assets/images/logo.jpg" type="image/x-icon">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script>
+    $(document).ready(function () {
+      $(".hrServicesHeaderContainerHeader").hover(function () {
+        $(".hrServicesHeaderContainer").removeClass("hidden")
+      }, function () {
+        $(".hrServicesHeaderContainer").hover(function () {
+          $(".hrServicesHeaderContainer").removeClass("hidden")
+        }, function () {
+          $(".hrServicesHeaderContainer").addClass("hidden")
+        })
+        $(".hrServicesHeaderContainer").addClass("hidden")
+      });
+
+
+
+      $(".digitalServicesHeaderContainerHeader").hover(function () {
+        $(".digitalServicesHeaderContainer").removeClass("hidden")
+      }, function () {
+        $(".digitalServicesHeaderContainer").hover(function () {
+          $(".digitalServicesHeaderContainer").removeClass("hidden")
+        }, function () {
+          $(".digitalServicesHeaderContainer").addClass("hidden")
+        });
+        $(".digitalServicesHeaderContainer").addClass("hidden")
+      });
+
+      $(".corporateServicesHeaderContainerHeader").hover(function () {
+        $(".corporateServicesHeaderContainer").removeClass("hidden")
+      }, function () {
+        $(".corporateServicesHeaderContainer").hover(function () {
+          $(".corporateServicesHeaderContainer").removeClass("hidden")
+        }, function () {
+          $(".corporateServicesHeaderContainer").addClass("hidden")
+        });
+        $(".corporateServicesHeaderContainer").addClass("hidden")
+      });
+
+    });
+  </script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#3C2B99',
+            secondary: '#FBB500',
+            accent: '#FBE116',
+          }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .service-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      background: linear-gradient(135deg, rgba(251, 181, 0, 0.05) 0%, rgba(251, 225, 22, 0.05) 50%, rgba(60, 43, 153, 0.05) 100%);
+    }
+
+    .service-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .section-title {
+      position: relative;
+    }
+
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80px;
+      height: 3px;
+      background: linear-gradient(90deg, #FBB500, #3C2B99);
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .fade-in {
+      animation: fadeIn 0.8s ease-out forwards;
+      opacity: 0;
+    }
+
+    /* Create an animation delay for each service card */
+    .service-card:nth-child(1) {
+      animation-delay: 0.1s;
+    }
+
+    .service-card:nth-child(2) {
+      animation-delay: 0.2s;
+    }
+
+    .service-card:nth-child(3) {
+      animation-delay: 0.3s;
+    }
+
+    .service-card:nth-child(4) {
+      animation-delay: 0.4s;
+    }
+
+    .service-card:nth-child(5) {
+      animation-delay: 0.5s;
+    }
+
+    .dropdown {
+      display: none;
+    }
+
+    .dropdown-trigger:hover .dropdown {
+      display: block;
+    }
+  </style>
+</head>
+
+<body class="bg-white">
+
+  <!-- Header -->
+  <header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="flex justify-between items-center py-4">
+        <div class="flex items-center">
+          <a href="./" class="flex gap-2">
+            <!-- <span class="text-primary">U</span><span class="text-secondary">S</span><span class="text-tertiary">E</span><span class="text-primary">S</span> -->
+            <!-- <img src="./assets/images/logo3.jpg" alt="" class="h-10" /> -->
+            <img src="./assets/images/logo.jpg" alt="" class="h-10" />
+            <div class="text-primary flex flex-col text-sm max-w-[15rem] ">
+              <span class="font-bold text-[1.18rem]">USES Inspiration Pvt. Ltd.</span>
+              <span class="text-[0.68rem] text-wrap">UNIVERSAL SUPPORT FOR ENTERPRISES & SERVICES</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex space-x-1">
+          <!-- About Us -->
+          <div class="relative dropdown-trigger group">
+            <button
+              class="px-3 py-2 rounded-md text-gray-700 hover:bg-primary hover:text-white transition duration-300 flex items-center">
+              About Us
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div
+              class="dropdown absolute left-0 pt-2 w-64 bg-white shadow-lg rounded-md overflow-hidden z-50 group-hover:block">
+              <a href="about.html#about"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">About Us</a>
+              <a href="about.html#vision"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Vision & Mission</a>
+              <a href="about.html#leadership"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Founder & Chief
+                Mentor</a>
+              <a href="about.html#inspirations"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Inspirations</a>
+              <a href="about.html#mentorsteam"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Mentors & Advisors</a>
+              <a href="about.html#directorsdesk"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Director Desk</a>
+              <a href="about.html#leadershipteam"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Leadership Team</a>
+              <a href="about.html#managementteam"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Management Team</a>
+              <a href="about.html#executionteam"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Execution Team</a>
+              <a href="about.html#associateteam"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Associate Team</a>
+            </div>
+          </div>
+
+          <!-- Associations -->
+          <div class="relative dropdown-trigger group">
+            <button
+              class="px-3 py-2 rounded-md text-gray-700 hover:bg-primary hover:text-white transition duration-300 flex items-center">
+              Associations
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div
+              class="dropdown absolute left-0 pt-2 w-64 bg-white shadow-lg rounded-md overflow-hidden z-50 group-hover:block">
+              <a href="./foundersclub.html"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Founders Club</a>
+              <a href="./associations.html"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Associations</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Sales and
+                Business Development Clients</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Supporting
+                Social Organizations</a>
+
+              <a href="https://www.facebook.com/share/rpLegncD62Wj8Vp8/?mibextid=K35XfP" target="_blank"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Join through
+                Facebook</a>
+              <a href="https://chat.whatsapp.com/LSa0ZF7bUfbJrQnlvH458P" target="_blank"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Join through
+                WhatsApp</a>
+              <a href="#" target="_blank"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Sales Partners</a>
+              <a href="#" target="_blank"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Retailing Partners</a>
+              <a href="#" target="_blank"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">PTP</a>
+              <a href="#" target="_blank"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Freelance Partners</a>
+
+            </div>
+          </div>
+
+          <!-- Universal Services -->
+          <div class="relative dropdown-trigger group">
+            <button
+              class="px-3 py-2 rounded-md text-gray-700 hover:bg-primary hover:text-white transition duration-300 flex items-center">
+              Universal Services
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div
+              class="dropdown absolute left-0 pt-2 w-80 bg-white shadow-lg rounded-md overflow-hidden z-50 group-hover:block">
+              <div class="p-2 border-b border-gray-200">
+                <p class="font-medium text-primary hrServicesHeaderContainerHeader">HR Services</p>
+                <div class="hrServicesHeaderContainer hidden">
+                  <a href="./medical-professional-recruitment.html"
+                    class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Medical Professional
+                    Recruitment</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">General
+                    Recruitment</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Payroll
+                    Management Service</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">HR
+                    Consulting Service</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Compliance
+                    Service</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">HR Audit
+                    Service</a>
+                </div>
+              </div>
+
+              <div class="p-2 border-b border-gray-200">
+                <p class="font-medium text-primary corporateServicesHeaderContainerHeader">Corporate Services</p>
+                <div class="corporateServicesHeaderContainer hidden">
+                  <a href="#"
+                    class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Registration and
+                    Incorporation</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Taxation
+                    Services</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Ecommerce
+                    Services</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Compliance
+                    and Due Diligence</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Business
+                    Analysis</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Accounting
+                    Services</a>
+                </div>
+              </div>
+
+              <div class="p-2 border-b border-gray-200">
+                <p class="font-medium text-primary digitalServicesHeaderContainerHeader">Digital Services</p>
+                <div class="digitalServicesHeaderContainer hidden">
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Graphic
+                    Designing</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Digital
+                    Marketing</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">App
+                    Development</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Website
+                    Development</a>
+                </div>
+              </div>
+
+              <div class="p-2 border-b border-gray-200">
+                <p class="font-medium text-primary creditConsultingHeaderContainerHeader">Credit Consulting</p>
+                <div class="creditConsultingHeaderContainer hidden">
+                  <!-- <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Graphic Designing</a>
+                <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Digital Marketing</a>
+                <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">App Development</a>
+                <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Website Development</a> -->
+                </div>
+              </div>
+
+              <div class="p-2 border-b border-gray-200">
+                <p class="font-medium text-primary eServicesHeaderContainerHeader">E-Services</p>
+                <div class="eServicesHeaderContainer hidden">
+                  <!-- <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Graphic Designing</a>
+                <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Digital Marketing</a>
+                <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">App Development</a>
+                <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Website Development</a> -->
+                </div>
+              </div>
+
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Business
+                Development Consultant</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Sales Channel
+                Development and Management</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Marketing and
+                Advertisements</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Support for
+                Social Cause</a>
+            </div>
+          </div>
+
+          <!-- Allied Services -->
+          <div class="relative dropdown-trigger group">
+            <button
+              class="px-3 py-2 rounded-md text-gray-700 hover:bg-primary hover:text-white transition duration-300 flex items-center">
+              Allied Services
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div
+              class="dropdown absolute left-0 pt-2 w-64 bg-white shadow-lg rounded-md overflow-hidden z-50 group-hover:block">
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">E-Commerce</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Social
+                Initiative Support</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">News &
+                Media</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Real
+                Estate</a>
+              <a href="#"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Construction</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Event &
+                Travel</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Legal Services
+                & PMC</a>
+            </div>
+          </div>
+
+          <!-- Let's Enterprise -->
+          <div class="relative dropdown-trigger group">
+            <a href="./letsenterprise.html"
+              class="px-3 py-2 rounded-md text-gray-700 hover:bg-primary hover:text-white transition duration-300 flex items-center">
+              Let's Enterprise
+
+            </a>
+
+          </div>
+
+
+          <!-- Initiatives -->
+          <div class="relative dropdown-trigger group">
+            <button
+              class="px-3 py-2 rounded-md text-gray-700 hover:bg-primary hover:text-white transition duration-300 flex items-center">
+              Initiatives
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div
+              class="dropdown absolute left-0 pt-2 w-64 bg-white shadow-lg rounded-md overflow-hidden z-50 group-hover:block">
+              <a href="https://www.ibnspace.com" target="_blank"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">IBN</a>
+              <a href="https://usesfoundation.org/" target="_blank"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">USES Foundation</a>
+              <a href="https://anginatactivities.com/" target="_blank"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Anginat Activities</a>
+              <a href="https://chat.whatsapp.com/CKVzEylIG9qDegHfVgHFBj"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">REPA</a>
+            </div>
+          </div>
+
+          <!-- Career -->
+          <div class="relative">
+            <a href="./career.html"
+              class="px-3 py-2 rounded-md text-gray-700 hover:bg-primary hover:text-white transition duration-300 flex items-center">
+              Career
+            </a>
+          </div>
+          <div class="relative">
+            <a href="./contactus.html"
+              class="px-3 py-2 rounded-md text-gray-700 hover:bg-primary hover:text-white transition duration-300 flex items-center">
+              Contact Us
+            </a>
+          </div>
+          <div class="h-10 w-10 rounded-full overflow-hidden relative border border-black">
+            <span class="h-10 w-10 opacity-0 absolute top-0 z-10" id="google_translate_element"></span>
+            <img
+              src="https://play-lh.googleusercontent.com/ZrNeuKthBirZN7rrXPN1JmUbaG8ICy3kZSHt-WgSnREsJzo2txzCzjIoChlevMIQEA"
+              alt="" class="h-7 w-8 left-1 absolute top-1" />
+          </div>
+          <!-- <span id="google_translate_element">
+  <span class="rounded-full overflow-hidden border border-black h-10 w-10"></span>
+  </span> -->
+        </nav>
+
+        <!-- Mobile Menu Button -->
+
+        <div class="lg:hidden text-gray-700 hover:text-primary focus:outline-none flex gap-5">
+          <button id="mobile-menu-button" class="lg:hidden text-gray-700 hover:text-primary focus:outline-none">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+            </svg>
+          </button>
+        </div>
+
+
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-200">
+      <div class="container mx-auto px-4 py-2">
+        <div class="space-y-1">
+          <!-- Mobile menu accordion items will be added via JavaScript -->
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="py-16 px-4 bg-gradient-to-br from-primary/5 via-secondary/5 to-accent/5">
+    <div class="container mx-auto max-w-6xl">
+      <div class="text-center mb-16">
+        <h1 class="text-4xl md:text-5xl font-bold mb-6 text-primary section-title">Medical Professional Recruitment</h1>
+        <div class="h-6"></div> <!-- Spacing for the underline effect -->
+        <p class="text-xl md:text-2xl text-gray-700 max-w-4xl mx-auto mt-6 fade-in">
+          Your trusted partner for hiring doctors and medical faculty partners
+        </p>
+      </div>
+
+      <div class="bg-white rounded-xl p-8 shadow-lg my-12 fade-in">
+        <p class="text-gray-700 leading-relaxed">
+          At US:ES Inspiration HR services, we specialise in cutting-edge recruitment services with a strong focus on
+          teaching faculty for medical colleges. Our expertise extends across various positions like Senior Resident,
+          Assistant Professors, Associate professors and Principal. We have a proven track of hiring the best of doctors
+          and securing highly talented and skilled professionals that drive success for our esteemed customers.
+        </p>
+        <p class="text-gray-700 leading-relaxed mt-4">
+          We are committed to achieving excellent results with less turnaround times (TAT) and efficiently on every
+          project we undertake, ensuring our clients have full confidence in the services and people we provide.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="py-16 px-4">
+    <div class="container mx-auto max-w-6xl">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-16 text-primary section-title">Our Services</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-16">
+        <!-- Service 1 -->
+        <div class="service-card rounded-xl p-8 border border-secondary/20 fade-in">
+          <div class="bg-secondary/10 w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-secondary" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-primary text-center mb-4">Premium Services</h3>
+          <p class="text-gray-700 text-center">
+            We recruit for nurses for both Medical Colleges and Hospitals. We staff compassionate individuals who
+            possess strong clinical skills, critical thinking abilities, and a dedication to patient care.
+          </p>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card rounded-xl p-8 border border-secondary/20 fade-in">
+          <div class="bg-secondary/10 w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-secondary" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-primary text-center mb-4">Doctor Recruitment for Hospital</h3>
+          <p class="text-gray-700 text-center">
+            We recruit for nurses for both Medical Colleges and Hospitals. We staff compassionate individuals who
+            possess strong clinical skills, critical thinking abilities, and a dedication to patient care.
+          </p>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card rounded-xl p-8 border border-secondary/20 fade-in">
+          <div class="bg-secondary/10 w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-secondary" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-primary text-center mb-4">Faculty for Medical Colleges</h3>
+          <p class="text-gray-700 text-center">
+            We recruit for nurses for both Medical Colleges and Hospitals. We staff compassionate individuals who
+            possess strong clinical skills, critical thinking abilities, and a dedication to patient care.
+          </p>
+        </div>
+
+        <!-- Service 4 -->
+        <div class="service-card rounded-xl p-8 border border-secondary/20 fade-in">
+          <div class="bg-secondary/10 w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-secondary" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-primary text-center mb-4">Nurses Recruitment</h3>
+          <p class="text-gray-700 text-center">
+            We recruit for nurses for both Medical Colleges and Hospitals. We staff compassionate individuals who
+            possess strong clinical skills, critical thinking abilities, and a dedication to patient care.
+          </p>
+        </div>
+
+        <!-- Service 5 -->
+        <div class="service-card rounded-xl p-8 border border-secondary/20 fade-in">
+          <div class="bg-secondary/10 w-16 h-16 rounded-full flex items-center justify-center mb-6 mx-auto">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-secondary" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+            </svg>
+          </div>
+          <h3 class="text-xl font-bold text-primary text-center mb-4">Paramedical Staff Recruitment</h3>
+          <p class="text-gray-700 text-center">
+            We recruit for nurses for both Medical Colleges and Hospitals. We staff compassionate individuals who
+            possess strong clinical skills, critical thinking abilities, and a dedication to patient care.
+          </p>
+        </div>
+
+        <!-- Empty div for grid alignment on 3-column layouts -->
+        <div class="hidden lg:block"></div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      // Animation for fade-in elements
+      const fadeElements = document.querySelectorAll('.fade-in');
+
+      function checkScroll() {
+        fadeElements.forEach(element => {
+          const elementTop = element.getBoundingClientRect().top;
+          const elementVisible = 150;
+
+          if (elementTop < window.innerHeight - elementVisible) {
+            element.style.opacity = '1';
+            element.style.transform = 'translateY(0)';
+          }
+        });
+      }
+
+      // Check positions on load
+      checkScroll();
+
+      // Check positions on scroll
+      window.addEventListener('scroll', checkScroll);
+
+      // Service cards hover effect enhancement
+      const serviceCards = document.querySelectorAll('.service-card');
+      serviceCards.forEach(card => {
+        card.addEventListener('mouseenter', function () {
+          this.style.backgroundColor = 'rgba(251, 181, 0, 0.1)';
+        });
+
+        card.addEventListener('mouseleave', function () {
+          this.style.backgroundColor = '';
+        });
+      });
+    });
+  </script>
+  <!-- Call to Action -->
+  <section class="py-16 bg-primary text-white">
+    <div class="container mx-auto px-4 md:px-6 text-center">
+      <h2 class="text-3xl font-bold mb-4">Ready to Grow Your Business?</h2>
+      <p class="text-xl mb-8 max-w-3xl mx-auto">Join USES and leverage our expertise and network to take your enterprise
+        to the next level.</p>
+      <div class="flex flex-col md:flex-row justify-center gap-4">
+        <a href="./contactus.html"
+          class="inline-block bg-transparent border-2 border-white hover:text-secondary hover:border-secondary font-bold px-8 py-3 rounded-full transition duration-300">Contact
+          Us</a>
+        <a href="./about.html"
+          class="inline-block bg-transparent border-2 border-white hover:text-secondary hover:border-secondary font-bold px-8 py-3 rounded-full transition duration-300">Learn
+          More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white pt-16 pb-8">
+    <div class="container mx-auto px-4 md:px-6">
+
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+        <!-- Contact Information -->
+        <div>
+          <div class="mb-12 text-center">
+            <a href="./" class="text-2xl font-bold flex justify-center">
+              <!-- <span class="text-secondary">U</span><span class="text-tertiary">S</span><span class="text-white">E</span><span class="text-secondary">S</span> -->
+              <img src="./assets/images/logo.jpg" alt="" class="h-20 rounded-full" />
+            </a>
+            <div class="flex flex-col items-center ">
+              <span class=" ml-2 text-[1.19rem] ">USES Inspiration Pvt. Ltd.</span>
+              <span class="max-w-[19rem] font-light text-[0.68rem]  pt-1 pl-1">UNIVERSAL SUPPORT FOR ENTERPRISES &
+                SERVICES</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Office Locations -->
+        <div>
+          <!-- <h3 class="text-xl font-semibold mb-6">Contact Us</h3>
+          <div class="space-y-4">
+            <p class="flex items-start">
+              <i class="fa-solid fa-clock mt-1 mr-3 text-secondary"></i>
+              <span>MON-SAT, 10:00 am - 07:00 pm</span>
+            </p>
+            <p class="flex items-start">
+              <i class="fas fa-phone-alt mt-1 mr-3 text-secondary"></i>
+              <span><a href="tel:9123728383">91237-28383</a> / <a href="tel:8108628383">81086-28383</a> / <br/><a href="tel:2235225711">022352-25711</a></span>
+            </p>
+            <p class="flex items-start">
+              <i class="fas fa-envelope mt-1 mr-3 text-secondary"></i>
+              <a href="mailto:mail@usesinspiration.com">mail@usesinspiration.com</a>
+            </p>
+          </div> -->
+
+        </div>
+
+        <div>
+          <h3 class="text-xl font-semibold mb-6">Registered Office</h3>
+          <p class="mb-4">
+            <a href="https://maps.app.goo.gl/8Do9HR9DX1wAVWRS8" target="_blank">3/B, 1st Floor, Asad Compound, Opp.
+              Mukund Hospital, Andheri Kurla Road, Marol Pipeline, Andheri East, Mumbai - 400059</a>
+          </p>
+          <p class="mb-10">
+            <!-- <a href="mailto:mail@usesinspiration.com" class="text-secondary hover:text-tertiary">mail@usesinspiration.com</a> -->
+          </p>
+          <!-- <h3 class="text-xl font-semibold mb-6">Registered Office (Office 1)</h3>
+          <p class="mb-10">
+            3/B, 1st Floor, Asad Compound, Opp. Mukund Hospital, Andheri Kurla Road, Marol Pipeline, Andheri East, Mumbai - 400059
+          </p>
+          <h3 class="text-xl font-semibold mb-6">MIDC Office (Office 2)</h3>
+          <p class="mb-4">
+            104 - A Wing, Sai Darshan Build, MIDC, Andheri East, MUMBAI - 400093
+          </p> -->
+        </div>
+
+        <div>
+          <h3 class="text-xl font-semibold mb-6">Contact Us</h3>
+          <div class="space-y-4">
+            <p class="flex items-start">
+              <i class="fa-solid fa-clock mt-1 mr-3 text-secondary"></i>
+              <span>MON-SAT, 10:00 am - 07:00 pm</span>
+            </p>
+            <p class="flex items-start">
+              <i class="fas fa-phone-alt mt-1 mr-3 text-secondary"></i>
+              <span><a href="tel:9123728383">91237-28383</a> / <a href="tel:8108628383">81086-28383</a> / <br /><a
+                  href="tel:2235225711">022352-25711</a></span>
+            </p>
+            <p class="flex items-start">
+              <i class="fas fa-envelope mt-1 mr-3 text-secondary"></i>
+              <a href="mailto:mail@usesinspiration.com">mail@usesinspiration.com</a>
+            </p>
+          </div>
+
+          <div class="flex space-x-4 mt-6">
+            <a href="https://www.facebook.com/usesinspiration/" target="_blank"
+              class="text-white hover:text-secondary transition duration-300">
+              <i class="fab fa-facebook-f text-xl"></i>
+            </a>
+            <a href="https://www.instagram.com/usesinspiration/" target="_blank"
+              class="text-white hover:text-secondary transition duration-300">
+              <i class="fab fa-instagram text-xl"></i>
+            </a>
+            <a href="https://www.linkedin.com/company/usesinspiration/" target="_blank"
+              class="text-white hover:text-secondary transition duration-300">
+              <i class="fab fa-linkedin-in text-xl"></i>
+            </a>
+            <a href="https://wa.me/9123728383" target="_blank"
+              class="text-white hover:text-secondary transition duration-300">
+              <i class="fab fa-whatsapp text-xl"></i>
+            </a>
+          </div>
+          <!-- <h3 class="text-xl font-semibold mb-6">Other Locations</h3>
+          
+          <div class="mb-6">
+            <h4 class="font-medium text-secondary mb-2">Ajmer Office</h4>
+            <p class="mb-2">G Block - 15, Near Vardhaman Dairy, Vaishali Nagar, Ajmer</p>
+            <p class="mb-2"><a href="tel:7014111940">7014111940</a></p>
+            <p>MON-SAT, 10:00 am - 06:00 pm</p>
+          </div>
+          
+          <div>
+            <h4 class="font-medium text-secondary mb-2">Patna Office</h4>
+            <p class="mb-2">2nd Floor, E-5, P C Colony Rd, Malahi Pakri, Kankarbagh, Patna, Bihar - 800020</p>
+            <p class="mb-2"><a href="tel:9123728383">91237-28383</a> / <a href="tel:8108628383">81086-28383</a></p>
+            <p>MON-SAT, 10:00 am - 07:00 pm</p>
+          </div> -->
+        </div>
+      </div>
+
+      <div class="border-t border-gray-800 pt-8">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-2 text-center">
+
+
+          <div class="text-sm text-gray-400">
+            <a href="https://mail.hostinger.com/" target="_blank">Web Mail</a>
+          </div>
+          <div class="text-sm text-gray-400">
+            &copy; <span id="current-year"></span> USES - Universal Support for Enterprises and Services. All rights
+            reserved.
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top"
+    class="fixed bottom-8 right-8 bg-primary hover:bg-secondary text-white rounded-full p-3 shadow-lg hidden transition duration-300">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
+    </svg>
+  </button>
+
+  <script>
+    // Animation for fade-in elements
+    document.addEventListener('DOMContentLoaded', function () {
+      const fadeElements = document.querySelectorAll('.fade-in');
+
+      function checkScroll() {
+        fadeElements.forEach(element => {
+          const elementTop = element.getBoundingClientRect().top;
+          const elementVisible = 150;
+
+          if (elementTop < window.innerHeight - elementVisible) {
+            element.style.opacity = '1';
+            element.style.transform = 'translateY(0)';
+          }
+        });
+      }
+
+      // Check positions on load
+      checkScroll();
+
+      // Check positions on scroll
+      window.addEventListener('scroll', checkScroll);
+    });
+  </script>
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileMenuContent = mobileMenu.querySelector('.space-y-1');
+
+    mobileMenuButton.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Generate Mobile Menu Accordions
+    const menuStructure = [
+      {
+        title: 'About Us',
+        items: [
+          { title: 'About Us', link: "./about.html" }, { title: 'Vision & Mission', link: "./about.html#vision" }, { title: 'Founder & Chief Mentor', link: "./about.html#leadership" }, { title: 'Inspirations', link: "./about.html#'Inspirations'" },
+          { title: 'Mentors & Advisors', link: "./about.html#mentorsteam" }, { title: 'Director Desk', link: "./about.html#directorsdesk" }, { title: 'Leadership Team', link: "./about.html#leadershipteam" }, { title: 'Management Team', link: "./about.html#managementteam" }, { title: 'Execution Team', link: "./about.html#executionteam" }, { title: 'Associate Team', link: "./about.html#associateteam" }
+        ]
+      },
+      {
+        title: 'Associations',
+        items: [
+          { title: 'Founders Club', link: "./foundersclub.html" }, { title: 'Associations', link: "./associations.html" }, { title: 'Sales and Business Development Clients', link: "#" },
+          { title: 'Supporting Social Organizations', link: "#" }, { title: 'Our Network', link: "#" }
+        ]
+      },
+      {
+        title: 'Universal Services',
+        groups: [
+          {
+            title: 'HR Services',
+            items: [
+              { title: 'Medical Professional Recruitment', link: "./medical-professional-recruitment.html" }, { title: 'General Recruitment', link: "#" }, { title: 'Payroll Management Service', link: "#" },
+              { title: 'HR Consulting Service', link: "#" }, { title: 'Compliance Service', link: "#" }, { title: 'HR Audit Service', link: "#" }
+            ]
+          },
+          {
+            title: 'Corporate Services',
+            items: [
+              { title: 'Registration and Incorporation', link: "#" }, { title: 'Taxation Services', link: "#" }, { title: 'Ecommerce Services', link: "#" },
+              { title: 'Compliance and Due Diligence', link: "#" }, { title: 'Business Analysis', link: "#" }, { title: 'Accounting Services', link: "#" }
+            ]
+          },
+          {
+            title: 'Digital Services',
+            items: [
+              { title: 'Graphic Designing', link: "#" }, { title: 'Digital Marketing', link: "#" }, { title: 'App Development', link: "#" }, { title: 'Website Development', link: "#" }
+            ]
+          }
+        ],
+        items: [
+          { title: 'Business Development Consultant', link: "#" }, { title: 'Sales Channel Development and Management', link: "#" },
+          { title: 'Marketing and Advertisements', link: "#" }, { title: 'Support for Social Cause', link: "#" },
+          { title: 'Credit Consulting', link: "#" }
+        ]
+      },
+      {
+        title: 'Allied Services',
+        items: [
+          { title: 'E-Commerce', link: "#" }, { title: 'Social Initiative Support', link: "#" }, { title: 'News & Media', link: "#" },
+          { title: 'Real Estate', link: "#" }, { title: 'Construction', link: "#" }, { title: 'Event & Travel', link: "#" }, { title: 'Legal Services & PMC', link: "#" }
+        ]
+      },
+      {
+        title: 'Let\'s Enterprise',
+        items: [
+          { title: 'Let\'s Enterprise', link: "./letsenterprise.html" }, { title: 'Join through Facebook', link: "https://www.facebook.com/share/rpLegncD62Wj8Vp8/?mibextid=K35XfP" }, { title: "'Join through WhatsApp'", link: "https://chat.whatsapp.com/LSa0ZF7bUfbJrQnlvH458P" }, { title: 'Sales Partners', link: "#" },
+          { title: 'Retailing Partners', link: "#" }, { title: 'PTP', link: "#" }, { title: 'Freelance Partners', link: "#" }
+        ]
+      },
+      {
+        title: 'Initiatives',
+        items: [
+          { title: 'USES Foundation', link: "https://usesfoundation.org/" }, { title: 'IBN', link: "./ibn.html" }, { title: 'Anginat Activities', link: "https://anginatactivities.com/" }, { title: 'REPA', link: "https://chat.whatsapp.com/CKVzEylIG9qDegHfVgHFBj" }
+        ]
+      },
+      {
+        title: 'Career',
+        link: './career.html'
+      },
+      {
+        title: 'Contact Us',
+        link: './contactus.html'
+      }
+    ];
+
+    // Build mobile menu
+    menuStructure.forEach((section, sectionIndex) => {
+      const sectionDiv = document.createElement('div');
+      sectionDiv.className = 'py-2';
+
+      // Create section header
+      if (section.link) {
+        const link = document.createElement('a');
+        link.href = section.link;
+        link.className = 'block px-4 py-2 text-base font-medium text-primary hover:bg-gray-100';
+        link.textContent = section.title;
+        sectionDiv.appendChild(link);
+      } else {
+        const header = document.createElement('button');
+        header.className = 'flex justify-between items-center w-full px-4 py-2 text-base font-medium text-primary hover:bg-gray-100 focus:outline-none';
+        header.innerHTML = `
+          ${section.title}
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transform transition-transform" viewBox="0 0 20 20" fill="currentColor">
+            <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+          </svg>
+        `;
+
+        // Create content div (initially hidden)
+        const contentDiv = document.createElement('div');
+        contentDiv.className = 'hidden mt-1 pl-4';
+
+        // Add groups if present
+        if (section.groups) {
+          section.groups.forEach(group => {
+            const groupDiv = document.createElement('div');
+            groupDiv.className = 'py-2';
+
+            const groupHeader = document.createElement('div');
+            const subGroupDiv = document.createElement('div');
+            subGroupDiv.className = `${(group.title == "HR Services") ? "hrServicesHeaderContainer" : group.title == "Corporate Services" ? "corporateServicesHeaderContainer" : "digitalServicesHeaderContainer"} hidden`;
+            groupHeader.className = `px-4 py-1 text-sm font-semibold text-secondary ${(group.title == "HR Services") ? "hrServicesHeaderContainerHeader" : group.title == "Corporate Services" ? "corporateServicesHeaderContainerHeader" : "digitalServicesHeaderContainerHeader"}`;
+            groupHeader.textContent = group.title;
+            groupDiv.appendChild(groupHeader);
+
+            group.items.forEach(item => {
+              const link = document.createElement('a');
+              link.href = item.link;
+              link.className = 'block px-4 py-1 text-sm text-gray-700 hover:text-primary';
+              link.textContent = item.title;
+
+              subGroupDiv.appendChild(link);
+              groupDiv.appendChild(subGroupDiv);
+            });
+
+            contentDiv.appendChild(groupDiv);
+          });
+        }
+
+        // Add direct items
+        if (section.items) {
+          section.items.forEach(item => {
+            const link = document.createElement('a');
+            link.href = item.link;
+            link.className = 'block px-4 py-2 text-sm text-gray-700 hover:text-primary';
+            link.textContent = item.title;
+            contentDiv.appendChild(link);
+          });
+        }
+
+        // Add toggle functionality
+        header.addEventListener('click', () => {
+          const icon = header.querySelector('svg');
+          icon.classList.toggle('rotate-180');
+          contentDiv.classList.toggle('hidden');
+        });
+
+        sectionDiv.appendChild(header);
+        sectionDiv.appendChild(contentDiv);
+      }
+
+      mobileMenuContent.appendChild(sectionDiv);
+    });
+
+
+    // Back to Top Button
+    const backToTopButton = document.getElementById('back-to-top');
+
+    window.addEventListener('scroll', () => {
+      if (window.pageYOffset > 300) {
+        backToTopButton.classList.remove('hidden');
+      } else {
+        backToTopButton.classList.add('hidden');
+      }
+    });
+
+    backToTopButton.addEventListener('click', () => {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+
+
+    const observer1 = new IntersectionObserver(handleIntersection, {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.1
+    });
+
+    document.querySelectorAll('section > div > div > h2, section > div > div > p, .grid > div').forEach(el => {
+      el.style.opacity = '0';
+      observer1.observe(el);
+    });
+  </script>
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'hi,en,mr,ur,gu,ta,te,kn', // customize your language list here
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+      }, 'google_translate_element');
+    }
+  </script>
+  <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+  </script>
+</body>
+
+</html>

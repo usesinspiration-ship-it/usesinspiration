@@ -1,0 +1,1933 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="google-site-verification" content="6r4iwmYIDyOd7f_YYz6Hxfh1EQjsNwzSrkuTQvSWVwU" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Let's Enterprise</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="shortcut icon" href="./assets/images/logo.jpg" type="image/x-icon">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+  <script>
+    $(document).ready(function () {
+      $(".hrServicesHeaderContainerHeader").hover(function () {
+        $(".hrServicesHeaderContainer").removeClass("hidden")
+      }, function () {
+        $(".hrServicesHeaderContainer").hover(function () {
+          $(".hrServicesHeaderContainer").removeClass("hidden")
+        }, function () {
+          $(".hrServicesHeaderContainer").addClass("hidden")
+        })
+        $(".hrServicesHeaderContainer").addClass("hidden")
+      });
+
+
+
+      $(".digitalServicesHeaderContainerHeader").hover(function () {
+        $(".digitalServicesHeaderContainer").removeClass("hidden")
+      }, function () {
+        $(".digitalServicesHeaderContainer").hover(function () {
+          $(".digitalServicesHeaderContainer").removeClass("hidden")
+        }, function () {
+          $(".digitalServicesHeaderContainer").addClass("hidden")
+        });
+        $(".digitalServicesHeaderContainer").addClass("hidden")
+      });
+
+      $(".corporateServicesHeaderContainerHeader").hover(function () {
+        $(".corporateServicesHeaderContainer").removeClass("hidden")
+      }, function () {
+        $(".corporateServicesHeaderContainer").hover(function () {
+          $(".corporateServicesHeaderContainer").removeClass("hidden")
+        }, function () {
+          $(".corporateServicesHeaderContainer").addClass("hidden")
+        });
+        $(".corporateServicesHeaderContainer").addClass("hidden")
+      });
+
+    });
+  </script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#3C2B99', // Purple
+            secondary: '#FBB500', // Yellow/Gold
+            accent: '#FBE116',   // Light Yellow
+          }
+        }
+      }
+    }
+  </script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            poppins: ['Poppins', 'sans-serif'],
+            roboto: ['Roboto', 'sans-serif']
+          },
+          colors: {
+            primary: {
+              DEFAULT: '#3C2B99',
+              light: '#6250B5',
+            },
+            accent: {
+              DEFAULT: '#FBB500',
+              light: '#FBE116',
+              dark: '#E0A400',
+            },
+            uses: {
+              primary: '#3C2B99',
+              accent: '#FBB500',
+              secondary: '#FBE116',
+            },
+            secondary: '#FBB500',
+            tertiary: '#FBE116',
+          },
+
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: all 0.8s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .founder-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    }
+
+    .founder-card {
+      transition: all 0.3s ease;
+    }
+
+    .gradient-bg {
+      background: linear-gradient(135deg, #3C2B99 0%, #6250C5 100%);
+    }
+
+    .dropdown {
+      display: none;
+    }
+
+    .dropdown-trigger:hover .dropdown {
+      display: block;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-50">
+  <!-- Header -->
+  <header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="container mx-auto px-4 md:px-6">
+      <div class="flex justify-between items-center py-4">
+        <div class="flex items-center">
+          <a href="./" class="flex gap-2">
+            <!-- <span class="text-primary">U</span><span class="text-secondary">S</span><span class="text-tertiary">E</span><span class="text-primary">S</span> -->
+            <!-- <img src="./assets/images/logo3.jpg" alt="" class="h-10" /> -->
+            <img src="./assets/images/logo.jpg" alt="" class="h-10" />
+            <div class="text-primary flex flex-col text-sm max-w-[15rem] ">
+              <span class="font-bold text-[1.18rem]">USES Inspiration Pvt. Ltd.</span>
+              <span class="text-[0.68rem] text-wrap">UNIVERSAL SUPPORT FOR ENTERPRISES & SERVICES</span>
+            </div>
+          </a>
+        </div>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex space-x-1">
+          <!-- About Us -->
+          <div class="relative dropdown-trigger group">
+            <button
+              class="px-3 py-2 rounded-md text-gray-700 hover:bg-primary hover:text-white transition duration-300 flex items-center">
+              About Us
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div
+              class="dropdown absolute left-0 pt-2 w-64 bg-white shadow-lg rounded-md overflow-hidden z-50 group-hover:block">
+              <a href="about.html#about"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">About Us</a>
+              <a href="about.html#vision"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Vision & Mission</a>
+              <a href="about.html#leadership"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Founder & Chief
+                Mentor</a>
+              <a href="about.html#inspirations"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Inspirations</a>
+              <a href="about.html#mentorsteam"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Mentors & Advisors</a>
+              <a href="about.html#directorsdesk"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Director Desk</a>
+              <a href="about.html#leadershipteam"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Leadership Team</a>
+              <a href="about.html#managementteam"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Management Team</a>
+              <a href="about.html#executionteam"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Execution Team</a>
+              <a href="about.html#associateteam"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Associate Team</a>
+            </div>
+          </div>
+
+          <!-- Associations -->
+          <div class="relative dropdown-trigger group">
+            <button
+              class="px-3 py-2 rounded-md text-gray-700 hover:bg-primary hover:text-white transition duration-300 flex items-center">
+              Associations
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div
+              class="dropdown absolute left-0 pt-2 w-64 bg-white shadow-lg rounded-md overflow-hidden z-50 group-hover:block">
+              <a href="./foundersclub.html"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Founders Club</a>
+              <a href="./associations.html"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Associations</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Sales and
+                Business Development Clients</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Supporting
+                Social Organizations</a>
+
+              <a href="https://www.facebook.com/share/rpLegncD62Wj8Vp8/?mibextid=K35XfP" target="_blank"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Join through
+                Facebook</a>
+              <a href="https://chat.whatsapp.com/LSa0ZF7bUfbJrQnlvH458P" target="_blank"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Join through
+                WhatsApp</a>
+              <a href="#" target="_blank"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Sales Partners</a>
+              <a href="#" target="_blank"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Retailing Partners</a>
+              <a href="#" target="_blank"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">PTP</a>
+              <a href="#" target="_blank"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Freelance Partners</a>
+
+            </div>
+          </div>
+
+          <!-- Universal Services -->
+          <div class="relative dropdown-trigger group">
+            <button
+              class="px-3 py-2 rounded-md text-gray-700 hover:bg-primary hover:text-white transition duration-300 flex items-center">
+              Universal Services
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div
+              class="dropdown absolute left-0 pt-2 w-80 bg-white shadow-lg rounded-md overflow-hidden z-50 group-hover:block">
+              <div class="p-2 border-b border-gray-200">
+                <p class="font-medium text-primary hrServicesHeaderContainerHeader">HR Services</p>
+                <div class="hrServicesHeaderContainer hidden">
+                  <a href="./medical-professional-recruitment.html"
+                    class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Medical Professional
+                    Recruitment</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">General
+                    Recruitment</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Payroll
+                    Management Service</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">HR
+                    Consulting Service</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Compliance
+                    Service</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">HR Audit
+                    Service</a>
+                </div>
+              </div>
+
+              <div class="p-2 border-b border-gray-200">
+                <p class="font-medium text-primary corporateServicesHeaderContainerHeader">Corporate Services</p>
+                <div class="corporateServicesHeaderContainer hidden">
+                  <a href="#"
+                    class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Registration and
+                    Incorporation</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Taxation
+                    Services</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Ecommerce
+                    Services</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Compliance
+                    and Due Diligence</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Business
+                    Analysis</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Accounting
+                    Services</a>
+                </div>
+              </div>
+
+              <div class="p-2 border-b border-gray-200">
+                <p class="font-medium text-primary digitalServicesHeaderContainerHeader">Digital Services</p>
+                <div class="digitalServicesHeaderContainer hidden">
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Graphic
+                    Designing</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Digital
+                    Marketing</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">App
+                    Development</a>
+                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Website
+                    Development</a>
+                </div>
+              </div>
+
+              <div class="p-2 border-b border-gray-200">
+                <p class="font-medium text-primary creditConsultingHeaderContainerHeader">Credit Consulting</p>
+                <div class="creditConsultingHeaderContainer hidden">
+                  <!-- <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Graphic Designing</a>
+                <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Digital Marketing</a>
+                <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">App Development</a>
+                <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Website Development</a> -->
+                </div>
+              </div>
+
+              <div class="p-2 border-b border-gray-200">
+                <p class="font-medium text-primary eServicesHeaderContainerHeader">E-Services</p>
+                <div class="eServicesHeaderContainer hidden">
+                  <!-- <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Graphic Designing</a>
+                <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Digital Marketing</a>
+                <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">App Development</a>
+                <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Website Development</a> -->
+                </div>
+              </div>
+
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Business
+                Development Consultant</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Sales Channel
+                Development and Management</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Marketing and
+                Advertisements</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Support for
+                Social Cause</a>
+            </div>
+          </div>
+
+          <!-- Allied Services -->
+          <div class="relative dropdown-trigger group">
+            <button
+              class="px-3 py-2 rounded-md text-gray-700 hover:bg-primary hover:text-white transition duration-300 flex items-center">
+              Allied Services
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div
+              class="dropdown absolute left-0 pt-2 w-64 bg-white shadow-lg rounded-md overflow-hidden z-50 group-hover:block">
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">E-Commerce</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Social
+                Initiative Support</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">News &
+                Media</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Real
+                Estate</a>
+              <a href="#"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Construction</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Event &
+                Travel</a>
+              <a href="#" class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Legal Services
+                & PMC</a>
+            </div>
+          </div>
+
+          <!-- Let's Enterprise -->
+          <div class="relative dropdown-trigger group">
+            <a href="./letsenterprise.html"
+              class="px-3 py-2 rounded-md text-gray-700 hover:bg-primary hover:text-white transition duration-300 flex items-center">
+              Let's Enterprise
+
+            </a>
+
+          </div>
+
+          <!-- Initiatives -->
+          <div class="relative dropdown-trigger group">
+            <button
+              class="px-3 py-2 rounded-md text-gray-700 hover:bg-primary hover:text-white transition duration-300 flex items-center">
+              Initiatives
+              <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 ml-1" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+              </svg>
+            </button>
+            <div
+              class="dropdown absolute left-0 pt-2 w-64 bg-white shadow-lg rounded-md overflow-hidden z-50 group-hover:block">
+              <a href="https://www.ibnspace.com" target="_blank"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">IBN</a>
+              <a href="https://usesfoundation.org/" target="_blank"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">USES Foundation</a>
+              <a href="https://anginatactivities.com/" target="_blank"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">Anginat Activities</a>
+              <a href="https://chat.whatsapp.com/CKVzEylIG9qDegHfVgHFBj"
+                class="block px-4 py-2 text-sm text-gray-700 hover:bg-primary hover:text-white">REPA</a>
+            </div>
+          </div>
+
+          <!-- Career -->
+          <div class="relative">
+            <a href="./career.html"
+              class="px-3 py-2 rounded-md text-gray-700 hover:bg-primary hover:text-white transition duration-300 flex items-center">
+              Career
+            </a>
+          </div>
+          <div class="relative">
+            <a href="./contactus.html"
+              class="px-3 py-2 rounded-md text-gray-700 hover:bg-primary hover:text-white transition duration-300 flex items-center">
+              Contact Us
+            </a>
+          </div>
+          <div class="h-10 w-10 rounded-full overflow-hidden relative border border-black">
+            <span class="h-10 w-10 opacity-0 absolute top-0 z-10" id="google_translate_element"></span>
+            <img
+              src="https://play-lh.googleusercontent.com/ZrNeuKthBirZN7rrXPN1JmUbaG8ICy3kZSHt-WgSnREsJzo2txzCzjIoChlevMIQEA"
+              alt="" class="h-7 w-8 left-1 absolute top-1" />
+          </div>
+          <!-- <span id="google_translate_element">
+  <span class="rounded-full overflow-hidden border border-black h-10 w-10"></span>
+  </span> -->
+        </nav>
+
+        <!-- Mobile Menu Button -->
+
+        <div class="lg:hidden text-gray-700 hover:text-primary focus:outline-none flex gap-5">
+          <button id="mobile-menu-button" class="lg:hidden text-gray-700 hover:text-primary focus:outline-none">
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+            </svg>
+          </button>
+        </div>
+
+
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-200">
+      <div class="container mx-auto px-4 py-2">
+        <div class="space-y-1">
+          <!-- Mobile menu accordion items will be added via JavaScript -->
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="py-16 px-4 md:px-8">
+    <!-- Header Section -->
+    <div class="container mx-auto max-w-6xl mb-10 text-center reveal">
+      <h1 class="text-5xl md:text-6xl font-bold text-primary mb-4">Let's Enterprise</h1>
+      <p class="text-xl text-gray-600 mb-8 max-w-3xl mx-auto">Business Networking & Facilitation Platform for
+        Professionals & Entrepreneurs</p>
+      <div class="w-24 h-1 bg-secondary mx-auto"></div>
+    </div>
+
+    <div class="container mx-auto px-4 md:px-8">
+      <div class="mx-auto">
+        <div class="mb-12 reveal" style="transition-delay: 0.4s;">
+          <div class="flex gap-3 max-[478px]:flex-col">
+            <div class="max-[478px]:flex justify-between items-end">
+
+              <select id="city" name="city"
+                class="w-[80%] inline-block bg-transparent border-2 text-primary border-primary font-bold px-3 py-1 rounded-lg"
+                onchange="filterTable()">
+                <option value="All" selected>All Cities</option>
+                <option value="Mumbai">Mumbai</option>
+                <option value="Kolkata">Kolkata</option>
+                <option value="Indore">Indore</option>
+                <option value="Patna">Patna</option>
+                <option value="Deoghar">Deoghar</option>
+                <option value="Ranchi">Ranchi</option>
+                <option value="Gopalganj">Gopalganj</option>
+                <option value="Noida">Noida</option>
+                <option value="Thane">Thane</option>
+                <option value="Chandigarh">Chandigarh</option>
+                <option value="Goa">Goa</option>
+                <option value="Ajmer">Ajmer</option>
+                <option value="Pune">Pune</option>
+                <option value="Delhi">Delhi</option>
+                <option value="Jaipur">Jaipur</option>
+                <option value="Vadodara">Vadodara</option>
+                <option value="Lucknow">Lucknow</option>
+                <option value="Purnia">Purnia</option>
+              </select>
+            </div>
+            <div class="max-[478px]:flex justify-between items-end">
+
+              <select id="sector" name="sector"
+                class="w-[80%] inline-block bg-transparent border-2 text-primary border-primary font-bold px-3 py-1 rounded-lg"
+                onchange="filterTable()">
+                <option value="All" selected>All Sectors</option>
+                <option value="Paint">Paint</option>
+                <option value="Interior">Interior</option>
+                <option value="Education">Education</option>
+                <option value="Music">Music</option>
+                <option value="HR">HR</option>
+                <option value="Corporate">Corporate</option>
+                <option value="Loan">Loan</option>
+                <option value="Legal">Legal</option>
+                <option value="News">News</option>
+                <option value="Digital">Digital</option>
+                <option value="Graphic">Graphic</option>
+                <option value="Real Estate">Real Estate</option>
+                <option value="Accounts">Accounts</option>
+                <option value="Water Purifier">Water Purifier</option>
+                <option value="Homeopathic">Homeopathic</option>
+                <option value="Hotel">Hotel</option>
+                <option value="Tiles">Tiles</option>
+                <option value="Travel">Travel</option>
+                <option value="Architect">Architect</option>
+                <option value="Trolley">Trolley</option>
+                <option value="Agarbatti">Agarbatti</option>
+                <option value="Dental">Dental</option>
+                <option value="Wealth Management">Wealth Management</option>
+                <option value="Beverages">Beverages</option>
+                <option value="Cleaning Products">Cleaning Products</option>
+                <option value="PVC Pipe">PVC Pipe</option>
+                <option value="Food">Food</option>
+                <option value="Life Insurance">Life Insurance</option>
+                <option value="Restaurant">Restaurant</option>
+                <option value="E Services">E Services</option>
+                <option value="Computer">Computer</option>
+                <option value="Production">Production</option>
+                <option value="Animal Feed">Animal Feed</option>
+                <option value="Fire Safety">Fire Safety</option>
+                <option value="Industrial solution">Industrial solution</option>
+                <option value="Coworking">Coworking</option>
+                <option value="Recruitment">Recruitment</option>
+                <option value="Video Editing">Video Editing</option>
+                <option value="Website">Website</option>
+                <option value="Hospital">Hospital</option>
+                <option value="Health Insurance">Health Insurance</option>
+                <option value="Movie">Movie</option>
+                <option value="Share Trading">Share Trading</option>
+                <option value="Homoeopathic">Homoeopathic</option>
+                <option value="Cloth">Cloth</option>
+                <option value="Logistic">Logistic</option>
+                <option value="Cable">Cable</option>
+                <option value="Religious">Religious</option>
+                <option value="Temple">Temple</option>
+                <option value="Electric">Electric</option>
+                <option value="Software">Software</option>
+                <option value="Bike">Bike</option>
+                <option value="NGO">NGO</option>
+                <option value="Eye">Eye</option>
+                <option value="Air Conditionor">Air Conditionor</option>
+                <option value="Printing">Printing</option>
+                <option value="Ayurveda">Ayurveda</option>
+                <option value="Motor School">Motor School</option>
+                <option value="Tour & Travels">Tour & Travels</option>
+                <option value="Swayambhu Mandir">Swayambhu Mandir</option>
+              </select>
+            </div>
+          </div>
+          <div class="w-full bg-uses-accent h-[2px] mb-4 mt-2"></div>
+          <div class=" bg-gray-50 min-h-screen">
+            <div class="overflow-auto  rounded-lg border border-gray-200 h-[700px]">
+              <table class="min-w-full divide-y divide-gray-300 text-sm" id="recordTable">
+
+                <thead class="bg-primary sticky top-0 z-10 shadow-md">
+                  <tr>
+                    <th class="px-1 py-3 text-center text-xs font-bold uppercase tracking-wider text-white">City</th>
+                    <th class="px-1 py-3 text-center text-xs font-bold uppercase tracking-wider text-white">Sector</th>
+                    <th class="px-1 py-3 text-center text-xs font-bold uppercase tracking-wider text-white">Profile</th>
+
+
+                    <th class="px-1 py-3 text-center text-xs font-bold uppercase tracking-wider text-white">Members</th>
+
+                    <th class="px-1 py-3 text-center text-xs font-bold uppercase tracking-wider text-white">Mobile</th>
+                    <th class="px-1 py-3 text-center text-xs font-bold uppercase tracking-wider text-white">Location
+                    </th>
+                    <th class="px-1 py-3 text-left text-xs font-bold uppercase tracking-wider text-white">Weblinks</th>
+                    <th
+                      class="px-1 py-3 text-left text-xs font-bold uppercase tracking-wider text-white whitespace-nowrap">
+                      Key Business</th>
+                  </tr>
+                </thead>
+
+                <tbody class="divide-y divide-gray-200">
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class=" p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Paint</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Manufacturer</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/samso.png" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> Samsolite Paints Ltd </span>
+                        <span class="text-xs text-left whitespace-nowrap">Anjali Viswakarma, Admin</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:8108980941"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">8108980941</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Andheri</td>
+                    <td class="p-2 text-left">
+                      <a href="https://www.samsolite.com/" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">www.samsolite.com</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-700">Wall Putty, Emulsions, Wall Primer</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 ">Interior</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Interior designer and contractor</td>
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/rightAngle.jpeg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> Right Angle Interior Pvt Ltd
+                        </span>
+                        <span class="text-xs text-left whitespace-nowrap">Viren Jaiswal, Founder</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9323005060"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9323005060</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Ghatkopar</td>
+                    <td class="p-2 text-left">
+                      <a href="https://www.facebook.com/rightanglerealty" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">www.facebook.com/rightanglerealty</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-700"> sound acoustic studio and cinema hall.</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Kolkata</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Education</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Consultant</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/Logo12.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> The Tech Consultant </span>
+                        <span class="text-xs text-left whitespace-nowrap">Sandeep Prasad, Founder</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:8969442819"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">8969442819</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Rajarhat</td>
+                    <td class="p-2 text-left">
+                      <a href="https://www.thetechconsultant.co.in/" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">www.thetechconsultant.co.in/</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-700"> Accreditation & Approval ( NBA - NAAC ) , establishment OF
+                      technical Institute</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Music</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Singer</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/Pramod.jpeg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> Professional Singer </span>
+                        <span class="text-xs text-left whitespace-nowrap">Pramod Tambe</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9819038933"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9819038933</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Andheri</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">HR</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Service Provider</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/logoUSESINSPI.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> USES Inspiration Pvt Ltd </span>
+                        <span class="text-xs text-left whitespace-nowrap">Shashi Jaya, Director</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:798701538"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">798701538</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Andheri</td>
+                    <td class="p-2 text-left">
+                      <a href="http://www.usesinspiration.com/" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">www.usesinspiration.com/</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Corporate</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">CANHJC & Company</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/men.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> CANHJC & Company </span>
+                        <span class="text-xs text-left whitespace-nowrap">CA Niraj Jaiswal</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:7977244727"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">7977244727</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Andheri</td>
+                    <td class="p-2 text-left">
+                      <a href="https://nhjc.in/" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">https://nhjc.in/</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Loan</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Credit Consulting</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/logoUSESINSPI.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> USES Inspiration Pvt Ltd </span>
+                        <span class="text-xs text-left whitespace-nowrap">Ajay Pratap, Director</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:7506361495"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">7506361495</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Navi Mumbai</td>
+                    <td class="p-2 text-left">
+                      <a href="http://www.usesinspiration.com/" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">www.usesinspiration.com/</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Patna</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Education</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Consultant</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/Logo12.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> The Tech Consultant </span>
+                        <span class="text-xs text-left whitespace-nowrap">Sandeep Prasad, Founder</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:8969442819"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">8969442819</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Bihar</td>
+                    <td class="p-2 text-left">
+                      <a href="https://www.thetechconsultant.co.in/" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">www.thetechconsultant.co.in/</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-700"> Accreditation & Approval ( NBA - NAAC ) , establishment OF
+                      technical Institute</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Interior</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Interior Designer & Decorator</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/RatanGupta.png" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> Eloquent Enterprises </span>
+                        <span class="text-xs text-left whitespace-nowrap">Ratan Gupta, Proprietor</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9699396786"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9699396786</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Andheri</td>
+                    <td class="p-2 text-left">
+                      <a class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block"
+                        href="mailto:eloquentratan@gmail.com">eloquentratan@gmail.com</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Patna</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Legal</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Advocate</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/LegalCons.png" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> Legal Consultant </span>
+                        <span class="text-xs text-left whitespace-nowrap">Adv Rajesh Kumar</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9835042431"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9835042431</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Jamal Road</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Digital</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Digital Services</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/tomato.png" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap">Tomato Tech</span>
+                        <span class="text-xs text-left whitespace-nowrap">Brahmesh Varia</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:8369618482"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">8369618482</a>
+                    </td>
+
+
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Andheri</td>
+                    <td class="p-2 text-left">
+                      <a href="https://tomatotech.in/" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">tomatotech.in</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Patna</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Medical</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Medical Services</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/holistic hemo logo .jpeg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap">Holistic Hemo</span>
+                        <span class="text-xs text-left whitespace-nowrap">Kavita Upadhyay</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:8369618482"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9525233108</a>
+                    </td>
+
+
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Kankarbagh</td>
+                    <td class="p-2 text-left">
+                      <a href="mailto:holistichomoeobhv108@gmail.com" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">holistichomoeobhv108@gmail.com</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Legal</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Advocate</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/men.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> Adv Upadhyay </span>
+                        <span class="text-xs text-left whitespace-nowrap">Adv Ajay Upadhyay</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:986946626"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">986946626</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Ghatkopar</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">-</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Education</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Consultant</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/Logo12.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> The Tech Consultant </span>
+                        <span class="text-xs text-left whitespace-nowrap">Sandeep Prasad, Founder</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:8969442819"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">8969442819</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Jharkhand</td>
+                    <td class="p-2 text-left">
+                      <a href="https://www.thetechconsultant.co.in/" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">www.thetechconsultant.co.in/</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-700"> Accreditation & Approval ( NBA - NAAC ) , establishment OF
+                      technical Institute</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Graphic</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Designer</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/logoUSESINSPI.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> USES Inspiration Pvt Ltd</span>
+                        <span class="text-xs text-left whitespace-nowrap">Anil Yadav</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9326460479"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9326460479</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Andheri</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Real Estate</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Broker</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/men.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> RK Real Estate </span>
+                        <span class="text-xs text-left whitespace-nowrap">Kamal Singh</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9702204039"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9702204039</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Andheri</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Patna</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Accounts</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Accountant</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/men.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> Ajay Sinha </span>
+                        <span class="text-xs text-left whitespace-nowrap">Ajay Sinha</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9771490030"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9771490030</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Dak Bunglow Chauraha</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">-</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Education</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Consultant</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/Logo12.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> The Tech Consultant </span>
+                        <span class="text-xs text-left whitespace-nowrap">Sandeep Prasad, Founder</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:8969442819"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">8969442819</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Orissa
+
+                    </td>
+                    <td class="p-2 text-left">
+                      <a href="https://www.thetechconsultant.co.in/" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">www.thetechconsultant.co.in/</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-700"> Accreditation & Approval ( NBA - NAAC ) , establishment OF
+                      technical Institute</td>
+                  </tr>
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Patna</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Homeopathic</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Store</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/men.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> Holistic Homoeo </span>
+                        <span class="text-xs text-left whitespace-nowrap">Dr. Asif</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9525233108"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9525233108</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Ram Krishna Nagar</td>
+                    <td class="p-2 text-left">
+                      <a href="https://www.amazon.in/l/27943762031?me=A1EPUCN1UXPPSF&ref_=ssf_share" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">Amazon
+                        Store Link</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Deoghar</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Hotel</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Residential & Restaurant</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/men.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> Hotel Padmanane </span>
+                        <span class="text-xs text-left whitespace-nowrap">Abhishek Yadav</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:8797108543"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">8797108543</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">College Road</td>
+                    <td class="p-2 text-left">
+                      <a href="https://www.facebook.com/hotelpadmanane" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">Facebook
+                        Page</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">News</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">English Newspaper</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/Sprouts.png" alt="Profile Image"
+                          class="w-18 h-8  border border-gray-300 object-cover">
+                        <span class="text-xs text-left whitespace-nowrap">Unmesh Gujarathi</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9322755098"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9322755098</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Bhandup</td>
+                    <td class="p-2 text-left">
+                      <a href="https://sproutsnews.com/" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">https://sproutsnews.com/</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Noida</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Architect</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Consultant</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/men.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> Todays Architects Pvt. Ltd
+                        </span>
+                        <span class="text-xs text-left whitespace-nowrap">Sumit Srivastav</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9873820088"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9873820088</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Greater Noida</td>
+                    <td class="p-2 text-left">
+                      <a href="https://todaysarchitects.com/" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">https://todaysarchitects.com/</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Thane</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Trolley</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Manufacturer</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/men.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap">Adarsh Engineering Works </span>
+                        <span class="text-xs text-left whitespace-nowrap">Tushar Adekar</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:7039808708"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">7039808708</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Thane</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Dental</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Clinic</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/men.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> Smile Forever Dental Clinic
+                        </span>
+                        <span class="text-xs text-left whitespace-nowrap">Dr Megha Singhania</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:8080598598"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">8080598598</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Andheri</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Patna</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Wealth Management</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Service Provider</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/men.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap"> Rajat Intermediary Pvt Ltd
+                        </span>
+                        <span class="text-xs text-left whitespace-nowrap">Bimal Agarwal</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9431009950"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9431009950</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Budh Marg</td>
+                    <td class="p-2 text-left">
+                      <a href="https://wealthplankaro.com/" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">https://wealthplankaro.com/</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Beverages</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Company</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/men.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap">ONE Drinks Beverages Pvt.
+                          Ltd.</span>
+                        <span class="text-xs text-left whitespace-nowrap">Prem Jaiswal</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9821688002"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9821688002</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Santacruz</td>
+                    <td class="p-2 text-left">
+                      <a href="https://www.onedrinks.in/" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">https://www.onedrinks.in/</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Cleaning Products</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Manufacturer</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/men.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap">Netway Home Products India Pvt.
+                          Ltd.</span>
+                        <span class="text-xs text-left whitespace-nowrap">Jay Prasad</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9320238811"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9320238811</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Andheri</td>
+                    <td class="p-2 text-left">
+                      <a href="https://netwayindia.in/" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">https://netwayindia.in/</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Patna</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">PVC Pipe</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Manufacturer</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/men.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap">Keshav Industries</span>
+                        <span class="text-xs text-left whitespace-nowrap">Sunil Gupta</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9431017122"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9431017122,
+                        7257068296</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Patliputra</td>
+                    <td class="p-2 text-left">
+                      <a href="https://www.keshavindustries.in/" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">https://www.keshavindustries.in/</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Life Insurance</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Advisor</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/men.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+
+                        <span class="text-xs text-left whitespace-nowrap">Amresh Nabar</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9820201526"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9820201526</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Andheri</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">E Services</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Ecommerce</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/logoUSESINSPI.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap">USES Inspiration Pvt Ltd</span>
+                        <span class="text-xs text-left whitespace-nowrap">Harsha</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9892205181"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9892205181</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Andheri</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Ajmer</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">News</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Hindi Newspaper</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/men.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap">Surkhiya</span>
+                        <span class="text-xs text-left whitespace-nowrap">Sanjay Dubey</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9768516264"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9768516264</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Andheri</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Computer</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Store</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/men.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap">Unique Computers</span>
+                        <span class="text-xs text-left whitespace-nowrap">Shahan Sayyed</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9140439755"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9140439755</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Ghatkopar</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <!-- <tr class=" hover:bg-blue-50 transition-colors">
+          <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+          <td class="p-2 text-center text-gray-700 whitespace-nowrap">Hospital</td>
+          <td class="p-2 text-center text-gray-700 whitespace-nowrap">Blood Bank</td>
+          
+          <td class="p-2 text-gray-700">
+            <div class="flex items-center justify-center gap-2 flex-col">
+              <img src="./assets/images/men.jpg" alt="Profile Image" class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+              <span class=" text-left text-gray-900 font-medium text-nowrap" >Holy Spirit Hospital</span>
+              <span class="text-xs text-left whitespace-nowrap">Gopal Marathe</span>
+            </div>
+          </td>
+          <td class="p-2 text-center">
+            <a href="tel:7757083084" class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">7757083084</a>
+          </td>
+          <td class="p-2 text-center text-gray-700 whitespace-nowrap">Andheri</td>
+          <td class="p-2 text-left text-gray-400">-</td>
+          <td class="p-2 text-left text-gray-400">-</td>
+        </tr> -->
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Coworking</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Shared Offices</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/cowork.png" alt="Profile Image"
+                          class="w-18 h-10 border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap">Cowork 30</span>
+                        <span class="text-xs text-left whitespace-nowrap">CA Vetteeswar Perianadar</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9820431183"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9820431183</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Andheri</td>
+                    <td class="p-2 text-left">
+                      <a href="https://www.cowork30.com/" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">https://www.cowork30.com/</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Home & personal care</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Manufacturing</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/rc.png" alt="Profile Image"
+                          class="w-18 h-10  border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap">Reform Cleaners</span>
+                        <span class="text-xs text-left whitespace-nowrap">Shweta Jain</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9820431183"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">7045060290</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai Central</td>
+                    <td class="p-2 text-left">
+                      <a href="http://www.reformcleaners.in/" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">reformcleaners</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Graphic</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Designer</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/logoUSESINSPI.jpg" alt="Profile Image"
+                          class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+
+                        <span class="text-xs text-left whitespace-nowrap">Rahul Kunj</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:9716235206"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">9716235206</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Andheri</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+
+                  <tr class=" hover:bg-blue-50 transition-colors">
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Cable</td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Manufacturer</td>
+
+                    <td class="p-2 text-gray-700">
+                      <div class="flex items-center justify-center gap-2 flex-col">
+                        <img src="./assets/images/kenter.png" alt="Profile Image"
+                          class="w-20 h-10  border border-gray-300 object-cover">
+                        <span class=" text-left text-gray-900 font-medium text-nowrap">Kenter Cable India Pvt Ltd</span>
+                        <span class="text-xs text-left whitespace-nowrap">Rajnish Jha, Sales Manager</span>
+                      </div>
+                    </td>
+                    <td class="p-2 text-center">
+                      <a href="tel:8540095785"
+                        class="text-blue-600 hover:text-blue-800 font-medium whitespace-nowrap">8540095785</a>
+                    </td>
+                    <td class="p-2 text-center text-gray-700 whitespace-nowrap">Kurla</td>
+                    <td class="p-2 text-left">
+                      <a href="https://kentercables.com/" target="_blank"
+                        class="text-blue-600 hover:text-blue-800 text-xs truncate max-w-[150px] inline-block">https://kentercables.com/</a>
+                    </td>
+                    <td class="p-2 text-left text-gray-400">-</td>
+                  </tr>
+                  <!-- <tr class=" hover:bg-blue-50 transition-colors">
+          <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+          <td class="p-2 text-center text-gray-700 whitespace-nowrap">Religious</td>
+          <td class="p-2 text-center text-gray-700 whitespace-nowrap">Puja Path</td>
+          Shastri Dhruv Tiwari</td>
+          <td class="p-2 text-gray-700">
+            <div class="flex items-center justify-center gap-2 flex-col">
+              <img src="./assets/images/men.jpg" alt="Profile Image" class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+              <span class=" text-left text-gray-900 font-medium text-nowrap" > Samsolite Paints Ltd </span>
+              <span class="text-xs text-left whitespace-nowrap">Shastri Dhruv Tiwari</span>
+            </div>
+          </td>
+          <td class="p-2 text-center text-gray-400">-</td>
+          <td class="p-2 text-center text-gray-400">-</td>
+          <td class="p-2 text-left text-gray-400">-</td>
+          <td class="p-2 text-left text-gray-400">-</td>
+        </tr> -->
+                  <!-- <tr class=" hover:bg-blue-50 transition-colors">
+          <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+          <td class="p-2 text-center text-gray-700 whitespace-nowrap">Temple</td>
+          <td class="p-2 text-center text-gray-700 whitespace-nowrap">Gayatri Mandir</td>
+          Gayatri Mandir</td>
+          <td class="p-2 text-gray-700">
+            <div class="flex items-center justify-center gap-2 flex-col">
+              <img src="./assets/images/men.jpg" alt="Profile Image" class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+              <span class=" text-left text-gray-900 font-medium text-nowrap" > Samsolite Paints Ltd </span>
+              <span class="text-xs text-left whitespace-nowrap">Sharnamma Pancham Swami</span>
+            </div>
+          </td>
+          <td class="p-2 text-center text-gray-400">-</td>
+          <td class="p-2 text-center text-gray-700 whitespace-nowrap">Andheri</td>
+          <td class="p-2 text-left text-gray-400">-</td>
+          <td class="p-2 text-left text-gray-400">-</td>
+        </tr> -->
+                  <!-- <tr class=" hover:bg-blue-50 transition-colors">
+          <td class="p-2 text-center text-gray-700 whitespace-nowrap">Mumbai</td>
+          <td class="p-2 text-center text-gray-700 whitespace-nowrap">Temple</td>
+          <td class="p-2 text-center text-gray-700 whitespace-nowrap">Shiv Mandir</td>
+          Swayambhu Paleswar Shiv Mandir</td>
+          <td class="p-2 text-gray-700">
+            <div class="flex items-center justify-center gap-2 flex-col">
+              <img src="./assets/images/men.jpg" alt="Profile Image" class="w-8 h-8 rounded-full border border-gray-300 object-cover">
+              <span class=" text-left text-gray-900 font-medium text-nowrap" > Samsolite Paints Ltd </span>
+              <span class="text-xs text-left whitespace-nowrap">Shyam</span>
+            </div>
+          </td>
+          <td class="p-2 text-center text-gray-400">-</td>
+          <td class="p-2 text-center text-gray-700 whitespace-nowrap">Marol</td>
+          <td class="p-2 text-left text-gray-400">-</td>
+          <td class="p-2 text-left text-gray-400">-</td>
+        </tr> -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Call to Action -->
+  <section class="py-16 bg-primary text-white">
+    <div class="container mx-auto px-4 md:px-6 text-center">
+      <h2 class="text-3xl font-bold mb-4">Ready to Grow Your Business?</h2>
+      <p class="text-xl mb-8 max-w-3xl mx-auto">Join USES and leverage our expertise and network to take your enterprise
+        to the next level.</p>
+      <div class="flex flex-col md:flex-row justify-center gap-4">
+        <a href="./contactus.html"
+          class="inline-block bg-transparent border-2 border-white hover:text-secondary hover:border-secondary font-bold px-8 py-3 rounded-full transition duration-300">Contact
+          Us</a>
+        <a href="./about.html"
+          class="inline-block bg-transparent border-2 border-white hover:text-secondary hover:border-secondary font-bold px-8 py-3 rounded-full transition duration-300">Learn
+          More</a>
+      </div>
+    </div>
+  </section>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-white pt-16 pb-8">
+    <div class="container mx-auto px-4 md:px-6">
+
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+        <!-- Contact Information -->
+        <div>
+          <div class="mb-12 text-center">
+            <a href="./" class="text-2xl font-bold flex justify-center">
+              <!-- <span class="text-secondary">U</span><span class="text-tertiary">S</span><span class="text-white">E</span><span class="text-secondary">S</span> -->
+              <img src="./assets/images/logo.jpg" alt="" class="h-20 rounded-full" />
+            </a>
+            <div class="flex flex-col items-center ">
+              <span class=" ml-2 text-[1.19rem] ">USES Inspiration Pvt. Ltd.</span>
+              <span class="max-w-[19rem] font-light text-[0.68rem]  pt-1 pl-1">UNIVERSAL SUPPORT FOR ENTERPRISES &
+                SERVICES</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Office Locations -->
+        <div>
+          <!-- <h3 class="text-xl font-semibold mb-6">Contact Us</h3>
+          <div class="space-y-4">
+            <p class="flex items-start">
+              <i class="fa-solid fa-clock mt-1 mr-3 text-secondary"></i>
+              <span>MON-SAT, 10:00 am - 07:00 pm</span>
+            </p>
+            <p class="flex items-start">
+              <i class="fas fa-phone-alt mt-1 mr-3 text-secondary"></i>
+              <span><a href="tel:9123728383">91237-28383</a> / <a href="tel:8108628383">81086-28383</a> / <br/><a href="tel:2235225711">022352-25711</a></span>
+            </p>
+            <p class="flex items-start">
+              <i class="fas fa-envelope mt-1 mr-3 text-secondary"></i>
+              <a href="mailto:mail@usesinspiration.com">mail@usesinspiration.com</a>
+            </p>
+          </div> -->
+
+        </div>
+
+        <div>
+          <h3 class="text-xl font-semibold mb-6">Registered Office</h3>
+          <p class="mb-4">
+            <a href="https://maps.app.goo.gl/8Do9HR9DX1wAVWRS8" target="_blank">3/B, 1st Floor, Asad Compound, Opp.
+              Mukund Hospital, Andheri Kurla Road, Marol Pipeline, Andheri East, Mumbai - 400059</a>
+          </p>
+          <p class="mb-10">
+            <!-- <a href="mailto:mail@usesinspiration.com" class="text-secondary hover:text-tertiary">mail@usesinspiration.com</a> -->
+          </p>
+          <!-- <h3 class="text-xl font-semibold mb-6">Registered Office (Office 1)</h3>
+          <p class="mb-10">
+            3/B, 1st Floor, Asad Compound, Opp. Mukund Hospital, Andheri Kurla Road, Marol Pipeline, Andheri East, Mumbai - 400059
+          </p>
+          <h3 class="text-xl font-semibold mb-6">MIDC Office (Office 2)</h3>
+          <p class="mb-4">
+            104 - A Wing, Sai Darshan Build, MIDC, Andheri East, MUMBAI - 400093
+          </p> -->
+        </div>
+
+        <div>
+          <h3 class="text-xl font-semibold mb-6">Contact Us</h3>
+          <div class="space-y-4">
+            <p class="flex items-start">
+              <i class="fa-solid fa-clock mt-1 mr-3 text-secondary"></i>
+              <span>MON-SAT, 10:00 am - 07:00 pm</span>
+            </p>
+            <p class="flex items-start">
+              <i class="fas fa-phone-alt mt-1 mr-3 text-secondary"></i>
+              <span><a href="tel:9123728383">91237-28383</a> / <a href="tel:8108628383">81086-28383</a> / <br /><a
+                  href="tel:2235225711">022352-25711</a></span>
+            </p>
+            <p class="flex items-start">
+              <i class="fas fa-envelope mt-1 mr-3 text-secondary"></i>
+              <a href="mailto:mail@usesinspiration.com">mail@usesinspiration.com</a>
+            </p>
+          </div>
+
+          <div class="flex space-x-4 mt-6">
+            <a href="https://www.facebook.com/usesinspiration/" target="_blank"
+              class="text-white hover:text-secondary transition duration-300">
+              <i class="fab fa-facebook-f text-xl"></i>
+            </a>
+            <a href="https://www.instagram.com/usesinspiration/" target="_blank"
+              class="text-white hover:text-secondary transition duration-300">
+              <i class="fab fa-instagram text-xl"></i>
+            </a>
+            <a href="https://www.linkedin.com/company/usesinspiration/" target="_blank"
+              class="text-white hover:text-secondary transition duration-300">
+              <i class="fab fa-linkedin-in text-xl"></i>
+            </a>
+            <a href="https://wa.me/9123728383" target="_blank"
+              class="text-white hover:text-secondary transition duration-300">
+              <i class="fab fa-whatsapp text-xl"></i>
+            </a>
+          </div>
+          <!-- <h3 class="text-xl font-semibold mb-6">Other Locations</h3>
+          
+          <div class="mb-6">
+            <h4 class="font-medium text-secondary mb-2">Ajmer Office</h4>
+            <p class="mb-2">G Block - 15, Near Vardhaman Dairy, Vaishali Nagar, Ajmer</p>
+            <p class="mb-2"><a href="tel:7014111940">7014111940</a></p>
+            <p>MON-SAT, 10:00 am - 06:00 pm</p>
+          </div>
+          
+          <div>
+            <h4 class="font-medium text-secondary mb-2">Patna Office</h4>
+            <p class="mb-2">2nd Floor, E-5, P C Colony Rd, Malahi Pakri, Kankarbagh, Patna, Bihar - 800020</p>
+            <p class="mb-2"><a href="tel:9123728383">91237-28383</a> / <a href="tel:8108628383">81086-28383</a></p>
+            <p>MON-SAT, 10:00 am - 07:00 pm</p>
+          </div> -->
+        </div>
+      </div>
+
+      <div class="border-t border-gray-800 pt-8">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-2 text-center">
+
+
+          <div class="text-sm text-gray-400">
+            <a href="https://mail.hostinger.com/" target="_blank">Web Mail</a>
+          </div>
+          <div class="text-sm text-gray-400">
+            &copy; <span id="current-year"></span> USES - Universal Support for Enterprises and Services. All rights
+            reserved.
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Back to Top Button -->
+  <button id="back-to-top"
+    class="fixed bottom-8 right-8 bg-primary hover:bg-secondary text-white rounded-full p-3 shadow-lg hidden transition duration-300">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
+    </svg>
+  </button>
+
+
+  <script>
+    // Reveal animations on scroll
+    function reveal() {
+      const reveals = document.querySelectorAll('.reveal');
+
+      for (let i = 0; i < reveals.length; i++) {
+        const windowHeight = window.innerHeight;
+        const elementTop = reveals[i].getBoundingClientRect().top;
+        const elementVisible = 150;
+
+        if (elementTop < windowHeight - elementVisible) {
+          reveals[i].classList.add('active');
+        }
+      }
+    }
+
+    window.addEventListener('scroll', reveal);
+
+    // Initial reveal for elements already in viewport
+    reveal();
+  </script>
+  <script>
+    // Set current year in footer
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileMenuContent = mobileMenu.querySelector('.space-y-1');
+
+    mobileMenuButton.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Generate Mobile Menu Accordions
+    const menuStructure = [
+      {
+        title: 'About Us',
+        items: [
+          { title: 'About Us', link: "./about.html" }, { title: 'Vision & Mission', link: "./about.html#vision" }, { title: 'Founder & Chief Mentor', link: "./about.html#leadership" }, { title: 'Inspirations', link: "./about.html#'Inspirations'" },
+          { title: 'Mentors & Advisors', link: "./about.html#mentorsteam" }, { title: 'Director Desk', link: "./about.html#directorsdesk" }, { title: 'Leadership Team', link: "./about.html#leadershipteam" }, { title: 'Management Team', link: "./about.html#managementteam" }, { title: 'Execution Team', link: "./about.html#executionteam" }, { title: 'Associate Team', link: "./about.html#associateteam" }
+        ]
+      },
+      {
+        title: 'Associations',
+        items: [
+          { title: 'Founders Club', link: "./foundersclub.html" }, { title: 'Associations', link: "./associations.html" }, { title: 'Sales and Business Development Clients', link: "#" },
+          { title: 'Supporting Social Organizations', link: "#" }, { title: 'Our Network', link: "#" }
+        ]
+      },
+      {
+        title: 'Universal Services',
+        groups: [
+          {
+            title: 'HR Services',
+            items: [
+              { title: 'Medical Professional Recruitment', link: "./medical-professional-recruitment.html" }, { title: 'General Recruitment', link: "#" }, { title: 'Payroll Management Service', link: "#" },
+              { title: 'HR Consulting Service', link: "#" }, { title: 'Compliance Service', link: "#" }, { title: 'HR Audit Service', link: "#" }
+            ]
+          },
+          {
+            title: 'Corporate Services',
+            items: [
+              { title: 'Registration and Incorporation', link: "#" }, { title: 'Taxation Services', link: "#" }, { title: 'Ecommerce Services', link: "#" },
+              { title: 'Compliance and Due Diligence', link: "#" }, { title: 'Business Analysis', link: "#" }, { title: 'Accounting Services', link: "#" }
+            ]
+          },
+          {
+            title: 'Digital Services',
+            items: [
+              { title: 'Graphic Designing', link: "#" }, { title: 'Digital Marketing', link: "#" }, { title: 'App Development', link: "#" }, { title: 'Website Development', link: "#" }
+            ]
+          }
+        ],
+        items: [
+          { title: 'Business Development Consultant', link: "#" }, { title: 'Sales Channel Development and Management', link: "#" },
+          { title: 'Marketing and Advertisements', link: "#" }, { title: 'Support for Social Cause', link: "#" },
+          { title: 'Credit Consulting', link: "#" }
+        ]
+      },
+      {
+        title: 'Allied Services',
+        items: [
+          { title: 'E-Commerce', link: "#" }, { title: 'Social Initiative Support', link: "#" }, { title: 'News & Media', link: "#" },
+          { title: 'Real Estate', link: "#" }, { title: 'Construction', link: "#" }, { title: 'Event & Travel', link: "#" }, { title: 'Legal Services & PMC', link: "#" }
+        ]
+      },
+      {
+        title: 'Let\'s Enterprise',
+        items: [
+          { title: 'Let\'s Enterprise', link: "./letsenterprise.html" }, { title: 'Join through Facebook', link: "https://www.facebook.com/share/rpLegncD62Wj8Vp8/?mibextid=K35XfP" }, { title: "'Join through WhatsApp'", link: "https://chat.whatsapp.com/LSa0ZF7bUfbJrQnlvH458P" }, { title: 'Sales Partners', link: "#" },
+          { title: 'Retailing Partners', link: "#" }, { title: 'PTP', link: "#" }, { title: 'Freelance Partners', link: "#" }
+        ]
+      },
+      {
+        title: 'Initiatives',
+        items: [
+          { title: 'USES Foundation', link: "https://usesfoundation.org/" }, { title: 'IBN', link: "./ibn.html" }, { title: 'Anginat Activities', link: "https://anginatactivities.com/" }, { title: 'REPA', link: "https://chat.whatsapp.com/CKVzEylIG9qDegHfVgHFBj" }
+        ]
+      },
+      {
+        title: 'Career',
+        link: './career.html'
+      },
+      {
+        title: 'Contact Us',
+        link: './contactus.html'
+      }
+    ];
+
+    // Build mobile menu
+    menuStructure.forEach((section, sectionIndex) => {
+      const sectionDiv = document.createElement('div');
+      sectionDiv.className = 'py-2';
+
+      // Create section header
+      if (section.link) {
+        const link = document.createElement('a');
+        link.href = section.link;
+        link.className = 'block px-4 py-2 text-base font-medium text-primary hover:bg-gray-100';
+        link.textContent = section.title;
+        sectionDiv.appendChild(link);
+      } else {
+        const header = document.createElement('button');
+        header.className = 'flex justify-between items-center w-full px-4 py-2 text-base font-medium text-primary hover:bg-gray-100 focus:outline-none';
+        header.innerHTML = `
+          ${section.title}
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transform transition-transform" viewBox="0 0 20 20" fill="currentColor">
+            <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+          </svg>
+        `;
+
+        // Create content div (initially hidden)
+        const contentDiv = document.createElement('div');
+        contentDiv.className = 'hidden mt-1 pl-4';
+
+        // Add groups if present
+        if (section.groups) {
+          section.groups.forEach(group => {
+            const groupDiv = document.createElement('div');
+            groupDiv.className = 'py-2';
+
+            const groupHeader = document.createElement('div');
+            const subGroupDiv = document.createElement('div');
+            subGroupDiv.className = `${(group.title == "HR Services") ? "hrServicesHeaderContainer" : group.title == "Corporate Services" ? "corporateServicesHeaderContainer" : "digitalServicesHeaderContainer"} hidden`;
+            groupHeader.className = `px-4 py-1 text-sm font-semibold text-secondary ${(group.title == "HR Services") ? "hrServicesHeaderContainerHeader" : group.title == "Corporate Services" ? "corporateServicesHeaderContainerHeader" : "digitalServicesHeaderContainerHeader"}`;
+            groupHeader.textContent = group.title;
+            groupDiv.appendChild(groupHeader);
+
+            group.items.forEach(item => {
+              const link = document.createElement('a');
+              link.href = item.link;
+              link.className = 'block px-4 py-1 text-sm text-gray-700 hover:text-primary';
+              link.textContent = item.title;
+
+              subGroupDiv.appendChild(link);
+              groupDiv.appendChild(subGroupDiv);
+            });
+
+            contentDiv.appendChild(groupDiv);
+          });
+        }
+
+        // Add direct items
+        if (section.items) {
+          section.items.forEach(item => {
+            const link = document.createElement('a');
+            link.href = item.link;
+            link.className = 'block px-4 py-2 text-sm text-gray-700 hover:text-primary';
+            link.textContent = item.title;
+            contentDiv.appendChild(link);
+          });
+        }
+
+        // Add toggle functionality
+        header.addEventListener('click', () => {
+          const icon = header.querySelector('svg');
+          icon.classList.toggle('rotate-180');
+          contentDiv.classList.toggle('hidden');
+        });
+
+        sectionDiv.appendChild(header);
+        sectionDiv.appendChild(contentDiv);
+      }
+
+      mobileMenuContent.appendChild(sectionDiv);
+    });
+
+
+    // Back to Top Button
+    const backToTopButton = document.getElementById('back-to-top');
+
+    window.addEventListener('scroll', () => {
+      if (window.pageYOffset > 300) {
+        backToTopButton.classList.remove('hidden');
+      } else {
+        backToTopButton.classList.add('hidden');
+      }
+    });
+
+    backToTopButton.addEventListener('click', () => {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+
+
+    const observer = new IntersectionObserver(handleIntersection, {
+      root: null,
+      rootMargin: '0px',
+      threshold: 0.1
+    });
+
+    document.querySelectorAll('section > div > div > h2, section > div > div > p, .grid > div').forEach(el => {
+      el.style.opacity = '0';
+      observer.observe(el);
+    });
+  </script>
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'hi,en,mr,ur,gu,ta,te,kn', // customize your language list here
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+      }, 'google_translate_element');
+    }
+  </script>
+  <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+  </script>
+  <script>
+    function filterTable() {
+      var city = document.getElementById('city').value;
+      var sector = document.getElementById('sector').value;
+      var table = document.getElementById('recordTable');
+      var trs = table.getElementsByTagName('tr');
+      for (var i = 1; i < trs.length; i++) { // skip header row
+        var tds = trs[i].getElementsByTagName('td');
+        if (tds.length > 0) {
+          var rowCity = tds[0].textContent || tds[0].innerText;
+          var rowSector = tds[1].textContent || tds[1].innerText;
+          var show = (city === "All" || rowCity === city)
+            && (sector === "All" || rowSector === sector);
+          trs[i].style.display = show ? "" : "none";
+        }
+      }
+    }
+  </script>
+</body>
+
+</html>
