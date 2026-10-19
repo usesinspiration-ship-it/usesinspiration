@@ -61,6 +61,16 @@
         $(".corporateServicesHeaderContainer").addClass("hidden")
       });
 
+
+      $('.hrServicesHeaderContainerHeader').on('click', function () {
+        $('.hrServicesHeaderContainer').toggleClass('hidden');
+      });
+      $('.digitalServicesHeaderContainerHeader').on('click', function () {
+        $('.digitalServicesHeaderContainer').toggleClass('hidden');
+      });
+      $('.corporateServicesHeaderContainerHeader').on('click', function () {
+        $('.corporateServicesHeaderContainer').toggleClass('hidden');
+      });
     });
   </script>
   <script>
@@ -110,9 +120,9 @@
     }
 
     .reveal {
-      opacity: 0;
-      transform: translateY(30px);
-      transition: all 0.8s ease;
+      opacity: 1;
+      transform: translateY(0);
+      transition: all 0.5s ease;
     }
 
     .reveal.active {
@@ -303,16 +313,47 @@
               </div>
 
               <div class="p-2 border-b border-gray-200">
-                <p class="font-medium text-primary digitalServicesHeaderContainerHeader">Digital Services</p>
-                <div class="digitalServicesHeaderContainer hidden">
-                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Graphic
-                    Designing</a>
-                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Digital
-                    Marketing</a>
-                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">App
+                <p
+                  class="font-medium text-primary digitalServicesHeaderContainerHeader cursor-pointer flex justify-between items-center">
+                  <span>Tech & Digital Services</span>
+                  <svg class="h-3.5 w-3.5 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                  </svg>
+                </p>
+                <div class="digitalServicesHeaderContainer hidden pt-1 space-y-1">
+                  <a href="./website-development.html"
+                    class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white font-medium">🌐
+                    Custom Website Development</a>
+                  <a href="./affordable-website-development-mumbai.html"
+                    class="block px-4 py-1 text-xs text-gray-600 hover:bg-primary hover:text-white">↳ 💰 Affordable
+                    Vendor Websites (₹9,999)</a>
+                  <a href="./website-development-for-business.html"
+                    class="block px-4 py-1 text-xs text-gray-600 hover:bg-primary hover:text-white">↳ 🏢 Web Development
+                    for Business</a>
+                  <a href="./website-development-for-business-in-andheri.html"
+                    class="block px-4 py-1 text-xs text-gray-600 hover:bg-primary hover:text-white">↳ 📍 Web Development
+                    in Andheri</a>
+                  <a href="./best-web-development-companies-andheri-mumbai.html"
+                    class="block px-4 py-1 text-xs text-gray-600 hover:bg-primary hover:text-white">↳ 🏆 Best Web
+                    Companies (Andheri)</a>
+                  <a href="./app-development.html"
+                    class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white font-medium">📱
+                    Mobile App Development</a>
+                  <a href="./flutter-app-development-company-mumbai.html"
+                    class="block px-4 py-1 text-xs text-gray-600 hover:bg-primary hover:text-white">↳ 🚀 Flutter App
                     Development</a>
-                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Website
-                    Development</a>
+                  <a href="./mobile-app-development-cost-mumbai.html"
+                    class="block px-4 py-1 text-xs text-gray-600 hover:bg-primary hover:text-white">↳ 📊 Mumbai App Cost
+                    Guide</a>
+                  <a href="./shopify-store-development.html"
+                    class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white font-medium">🛒
+                    Shopify Store Development</a>
+                  <a href="./how-to-launch-shopify-store-mumbai.html"
+                    class="block px-4 py-1 text-xs text-gray-600 hover:bg-primary hover:text-white">↳ 📖 Mumbai Shopify
+                    Launch Guide</a>
+                  <a href="./ecommerce-website-development.html"
+                    class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white font-medium">🛍️
+                    E-Commerce Solutions</a>
                 </div>
               </div>
 
@@ -1444,7 +1485,7 @@
               class="text-white hover:text-secondary transition duration-300">
               <i class="fab fa-linkedin-in text-xl"></i>
             </a>
-            <a href="https://wa.me/9123728383" target="_blank"
+            <a href="https://wa.me/919123728383" target="_blank"
               class="text-white hover:text-secondary transition duration-300">
               <i class="fab fa-whatsapp text-xl"></i>
             </a>
@@ -1552,15 +1593,31 @@
       {
         title: 'About Us',
         items: [
-          { title: 'About Us', link: "./about.html" }, { title: 'Vision & Mission', link: "./about.html#vision" }, { title: 'Founder & Chief Mentor', link: "./about.html#leadership" }, { title: 'Inspirations', link: "./about.html#'Inspirations'" },
-          { title: 'Mentors & Advisors', link: "./about.html#mentorsteam" }, { title: 'Director Desk', link: "./about.html#directorsdesk" }, { title: 'Leadership Team', link: "./about.html#leadershipteam" }, { title: 'Management Team', link: "./about.html#executionteam" }, { title: 'Execution Team', link: "./about.html#managementteam" }, { title: 'Associate Team', link: "./about.html#associateteam" }
+          { title: 'About Us', link: "./about.html" },
+          { title: 'Vision & Mission', link: "./about.html#vision" },
+          { title: 'Founder & Chief Mentor', link: "./about.html#leadership" },
+          { title: 'Inspirations', link: "./about.html#inspirations" },
+          { title: 'Mentors & Advisors', link: "./about.html#mentorsteam" },
+          { title: 'Director Desk', link: "./about.html#directorsdesk" },
+          { title: 'Leadership Team', link: "./about.html#leadershipteam" },
+          { title: 'Management Team', link: "./about.html#managementteam" },
+          { title: 'Execution Team', link: "./about.html#executionteam" },
+          { title: 'Associate Team', link: "./about.html#associateteam" }
         ]
       },
       {
         title: 'Associations',
         items: [
-          { title: 'Founders Club', link: "./foundersclub.html" }, { title: 'Associations', link: "./associations.html" }, { title: 'Sales and Business Development Clients', link: "#" },
-          { title: 'Supporting Social Organizations', link: "#" }, { title: 'Our Network', link: "#" }
+          { title: 'Founders Club', link: "./foundersclub.html" },
+          { title: 'Associations', link: "./associations.html" },
+          { title: 'Sales and Business Development Clients', link: "#" },
+          { title: 'Supporting Social Organizations', link: "#" },
+          { title: 'Join through Facebook', link: "https://www.facebook.com/share/rpLegncD62Wj8Vp8/?mibextid=K35XfP" },
+          { title: 'Join through WhatsApp', link: "https://chat.whatsapp.com/LSa0ZF7bUfbJrQnlvH458P" },
+          { title: 'Sales Partners', link: "#" },
+          { title: 'Retailing Partners', link: "#" },
+          { title: 'PTP', link: "#" },
+          { title: 'Freelance Partners', link: "#" }
         ]
       },
       {
@@ -1569,48 +1626,80 @@
           {
             title: 'HR Services',
             items: [
-              { title: 'Medical Professional Recruitment', link: "./medical-professional-recruitment.html" }, { title: 'General Recruitment', link: "#" }, { title: 'Payroll Management Service', link: "#" },
-              { title: 'HR Consulting Service', link: "#" }, { title: 'Compliance Service', link: "#" }, { title: 'HR Audit Service', link: "#" }
+              { title: 'Medical Professional Recruitment', link: "./medical-professional-recruitment.html" },
+              { title: 'General Recruitment', link: "#" },
+              { title: 'Payroll Management Service', link: "#" },
+              { title: 'HR Consulting Service', link: "#" },
+              { title: 'Compliance Service', link: "#" },
+              { title: 'HR Audit Service', link: "#" }
             ]
           },
           {
             title: 'Corporate Services',
             items: [
-              { title: 'Registration and Incorporation', link: "#" }, { title: 'Taxation Services', link: "#" }, { title: 'Ecommerce Services', link: "#" },
-              { title: 'Compliance and Due Diligence', link: "#" }, { title: 'Business Analysis', link: "#" }, { title: 'Accounting Services', link: "#" }
+              { title: 'Registration and Incorporation', link: "#" },
+              { title: 'Taxation Services', link: "#" },
+              { title: 'Ecommerce Services', link: "#" },
+              { title: 'Compliance and Due Diligence', link: "#" },
+              { title: 'Business Analysis', link: "#" },
+              { title: 'Accounting Services', link: "#" }
             ]
           },
           {
-            title: 'Digital Services',
+            title: 'Tech & Digital Services',
             items: [
-              { title: 'Graphic Designing', link: "#" }, { title: 'Digital Marketing', link: "#" }, { title: 'App Development', link: "#" }, { title: 'Website Development', link: "#" }
+              { title: '🌐 Custom Website Development', link: "./website-development.html" },
+              { title: '💰 Affordable Vendor Websites (₹9,999)', link: "./affordable-website-development-mumbai.html" },
+              { title: '🏢 Web Development for Business', link: "./website-development-for-business.html" },
+              { title: '📍 Web Development in Andheri', link: "./website-development-for-business-in-andheri.html" },
+              { title: '🏆 Best Web Companies (Andheri)', link: "./best-web-development-companies-andheri-mumbai.html" },
+              { title: '📱 Mobile App Development', link: "./app-development.html" },
+              { title: '🚀 Flutter App Development', link: "./flutter-app-development-company-mumbai.html" },
+              { title: '📊 Mumbai App Cost Guide', link: "./mobile-app-development-cost-mumbai.html" },
+              { title: '🛒 Shopify Store Development', link: "./shopify-store-development.html" },
+              { title: '📖 Mumbai Shopify Launch Guide', link: "./how-to-launch-shopify-store-mumbai.html" },
+              { title: '🛍️ E-Commerce Solutions', link: "./ecommerce-website-development.html" }
             ]
           }
         ],
         items: [
-          { title: 'Business Development Consultant', link: "#" }, { title: 'Sales Channel Development and Management', link: "#" },
-          { title: 'Marketing and Advertisements', link: "#" }, { title: 'Support for Social Cause', link: "#" },
-          { title: 'Credit Consulting', link: "#" }
+          { title: 'Business Development Consultant', link: "#" },
+          { title: 'Sales Channel Development and Management', link: "#" },
+          { title: 'Marketing and Advertisements', link: "#" },
+          { title: 'Support for Social Cause', link: "#" }
         ]
       },
       {
         title: 'Allied Services',
         items: [
-          { title: 'E-Commerce', link: "#" }, { title: 'Social Initiative Support', link: "#" }, { title: 'News & Media', link: "#" },
-          { title: 'Real Estate', link: "#" }, { title: 'Construction', link: "#" }, { title: 'Event & Travel', link: "#" }, { title: 'Legal Services & PMC', link: "#" }
+          { title: 'E-Commerce', link: "#" },
+          { title: 'Social Initiative Support', link: "#" },
+          { title: 'News & Media', link: "#" },
+          { title: 'Real Estate', link: "#" },
+          { title: 'Construction', link: "#" },
+          { title: 'Event & Travel', link: "#" },
+          { title: 'Legal Services & PMC', link: "#" }
         ]
       },
       {
-        title: 'Let\'s Enterprise',
+        title: "Let's Enterprise",
         items: [
-          { title: 'Let\'s Enterprise', link: "./letsenterprise.html" }, { title: 'Join through Facebook', link: "https://www.facebook.com/share/rpLegncD62Wj8Vp8/?mibextid=K35XfP" }, { title: "'Join through WhatsApp'", link: "https://chat.whatsapp.com/LSa0ZF7bUfbJrQnlvH458P" }, { title: 'Sales Partners', link: "#" },
-          { title: 'Retailing Partners', link: "#" }, { title: 'PTP', link: "#" }, { title: 'Freelance Partners', link: "#" }
+          { title: "Let's Enterprise", link: "./letsenterprise.html" },
+          { title: 'Join through Facebook', link: "https://www.facebook.com/share/rpLegncD62Wj8Vp8/?mibextid=K35XfP" },
+          { title: 'Join through WhatsApp', link: "https://chat.whatsapp.com/LSa0ZF7bUfbJrQnlvH458P" },
+          { title: 'Sales Partners', link: "#" },
+          { title: 'Retailing Partners', link: "#" },
+          { title: 'PTP', link: "#" },
+          { title: 'Freelance Partners', link: "#" }
         ]
       },
       {
         title: 'Initiatives',
         items: [
-          { title: 'USES Foundation', link: "https://usesfoundation.org/" }, { title: 'IBN', link: "https://www.ibnspace.com" }, { title: 'Anginat Activities', link: "https://anginatactivities.com/" }, { title: 'REPA', link: "https://chat.whatsapp.com/CKVzEylIG9qDegHfVgHFBj" }
+          { title: 'USES Foundation', link: "https://usesfoundation.org/" },
+          { title: 'IBN', link: "https://www.ibnspace.com" },
+          { title: 'Anginat Activities', link: "https://anginatactivities.com/" },
+          { title: 'REPA', link: "https://chat.whatsapp.com/CKVzEylIG9qDegHfVgHFBj" }
         ]
       },
       {
@@ -1624,188 +1713,211 @@
     ];
 
     // Build mobile menu
-    menuStructure.forEach((section, sectionIndex) => {
-      const sectionDiv = document.createElement('div');
-      sectionDiv.className = 'py-2';
+    if (mobileMenuContent) {
+      mobileMenuContent.innerHTML = '';
+      menuStructure.forEach(section => {
+        const sectionDiv = document.createElement('div');
+        sectionDiv.className = 'py-1 border-b border-gray-100 last:border-b-0';
 
-      // Create section header
-      if (section.link) {
-        const link = document.createElement('a');
-        link.href = section.link;
-        link.className = 'block px-4 py-2 text-base font-medium text-primary hover:bg-gray-100';
-        link.textContent = section.title;
-        sectionDiv.appendChild(link);
-      } else {
-        const header = document.createElement('button');
-        header.className = 'flex justify-between items-center w-full px-4 py-2 text-base font-medium text-primary hover:bg-gray-100 focus:outline-none';
-        header.innerHTML = `
-          ${section.title}
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transform transition-transform" viewBox="0 0 20 20" fill="currentColor">
-            <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
-          </svg>
-        `;
+        if (section.link) {
+          const link = document.createElement('a');
+          link.href = section.link;
+          link.className = 'block px-4 py-2 text-base font-medium text-primary hover:bg-gray-50 rounded';
+          link.textContent = section.title;
+          sectionDiv.appendChild(link);
+        } else {
+          const header = document.createElement('button');
+          header.type = 'button';
+          header.className = 'flex justify-between items-center w-full px-4 py-2 text-base font-medium text-primary hover:bg-gray-50 focus:outline-none rounded transition';
+          header.innerHTML = `
+            <span>${section.title}</span>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transform transition-transform duration-200 text-gray-400" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          `;
 
-        // Create content div (initially hidden)
-        const contentDiv = document.createElement('div');
-        contentDiv.className = 'hidden mt-1 pl-4';
+          const contentDiv = document.createElement('div');
+          contentDiv.className = 'hidden mt-1 pl-3 space-y-1';
 
-        // Add groups if present
-        if (section.groups) {
-          section.groups.forEach(group => {
-            const groupDiv = document.createElement('div');
-            groupDiv.className = 'py-2';
+          if (section.groups) {
+            section.groups.forEach(group => {
+              if (group.items && group.items.length > 0) {
+                const groupDiv = document.createElement('div');
+                groupDiv.className = 'py-1';
 
-            const groupHeader = document.createElement('div');
-            const subGroupDiv = document.createElement('div');
-            subGroupDiv.className = `${(group.title == "HR Services") ? "hrServicesHeaderContainer" : group.title == "Corporate Services" ? "corporateServicesHeaderContainer" : "digitalServicesHeaderContainer"} hidden`;
-            groupHeader.className = `px-4 py-1 text-sm font-semibold text-secondary ${(group.title == "HR Services") ? "hrServicesHeaderContainerHeader" : group.title == "Corporate Services" ? "corporateServicesHeaderContainerHeader" : "digitalServicesHeaderContainerHeader"}`;
-            groupHeader.textContent = group.title;
-            groupDiv.appendChild(groupHeader);
+                const groupHeader = document.createElement('button');
+                groupHeader.type = 'button';
+                groupHeader.className = 'flex justify-between items-center w-full px-3 py-1.5 text-sm font-semibold text-secondary hover:text-primary focus:outline-none rounded hover:bg-gray-50 transition';
+                groupHeader.innerHTML = `
+                  <span>${group.title}</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 transform transition-transform duration-200 text-secondary" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                  </svg>
+                `;
 
-            group.items.forEach(item => {
+                const subGroupDiv = document.createElement('div');
+                subGroupDiv.className = 'hidden pl-3 space-y-1 border-l-2 border-secondary/30 ml-2 my-1';
+
+                group.items.forEach(item => {
+                  const link = document.createElement('a');
+                  link.href = item.link;
+                  link.className = 'block px-3 py-1 text-sm text-gray-700 hover:text-primary hover:bg-gray-50 rounded transition';
+                  link.textContent = item.title;
+                  subGroupDiv.appendChild(link);
+                });
+
+                groupHeader.addEventListener('click', (e) => {
+                  e.stopPropagation();
+                  const icon = groupHeader.querySelector('svg');
+                  icon.classList.toggle('rotate-180');
+                  subGroupDiv.classList.toggle('hidden');
+                });
+
+                groupDiv.appendChild(groupHeader);
+                groupDiv.appendChild(subGroupDiv);
+                contentDiv.appendChild(groupDiv);
+              }
+            });
+          }
+
+          if (section.items) {
+            section.items.forEach(item => {
               const link = document.createElement('a');
               link.href = item.link;
-              link.className = 'block px-4 py-1 text-sm text-gray-700 hover:text-primary';
+              link.className = 'block px-3 py-1.5 text-sm text-gray-700 hover:text-primary hover:bg-gray-50 rounded transition';
               link.textContent = item.title;
-
-              subGroupDiv.appendChild(link);
-              groupDiv.appendChild(subGroupDiv);
+              contentDiv.appendChild(link);
             });
+          }
 
-            contentDiv.appendChild(groupDiv);
+          header.addEventListener('click', () => {
+            const icon = header.querySelector('svg');
+            icon.classList.toggle('rotate-180');
+            contentDiv.classList.toggle('hidden');
           });
+
+          sectionDiv.appendChild(header);
+          sectionDiv.appendChild(contentDiv);
         }
 
-        // Add direct items
-        if (section.items) {
-          section.items.forEach(item => {
-            const link = document.createElement('a');
-            link.href = item.link;
-            link.className = 'block px-4 py-2 text-sm text-gray-700 hover:text-primary';
-            link.textContent = item.title;
-            contentDiv.appendChild(link);
-          });
-        }
+        mobileMenuContent.appendChild(sectionDiv);
+      });
 
-        // Add toggle functionality
-        header.addEventListener('click', () => {
-          const icon = header.querySelector('svg');
-          icon.classList.toggle('rotate-180');
-          contentDiv.classList.toggle('hidden');
+      // Banner Carousel
+      const slides = document.querySelectorAll('.banner-slide');
+      const dots = document.querySelectorAll('.carousel-dot');
+      let currentSlide = 0;
+      let slideInterval;
+
+      function showSlide(n) {
+        // Hide all slides
+        slides.forEach(slide => {
+          slide.classList.remove('active');
+
+          // Reset animation for text elements
+          slide.querySelectorAll('.animate-fade-in').forEach(el => {
+            // el.style.opacity = '0';
+            void el.offsetWidth; // Trigger reflow
+          });
         });
 
-        sectionDiv.appendChild(header);
-        sectionDiv.appendChild(contentDiv);
+        // Remove active class from all dots
+        dots.forEach(dot => {
+          dot.classList.remove('active');
+          dot.style.opacity = '0.5';
+        });
+
+        // Show the selected slide and activate corresponding dot
+        slides[n].classList.add('active');
+        dots[n].classList.add('active');
+        dots[n].style.opacity = '1';
+
+        // Re-trigger animations
+        setTimeout(() => {
+          slides[n].querySelectorAll('.animate-fade-in').forEach(el => {
+            el.style.opacity = '1';
+          });
+        }, 100);
+
+        currentSlide = n;
       }
 
-      mobileMenuContent.appendChild(sectionDiv);
-    });
-
-    // Banner Carousel
-    const slides = document.querySelectorAll('.banner-slide');
-    const dots = document.querySelectorAll('.carousel-dot');
-    let currentSlide = 0;
-    let slideInterval;
-
-    function showSlide(n) {
-      // Hide all slides
-      slides.forEach(slide => {
-        slide.classList.remove('active');
-
-        // Reset animation for text elements
-        slide.querySelectorAll('.animate-fade-in').forEach(el => {
-          el.style.opacity = '0';
-          void el.offsetWidth; // Trigger reflow
-        });
-      });
-
-      // Remove active class from all dots
-      dots.forEach(dot => {
-        dot.classList.remove('active');
-        dot.style.opacity = '0.5';
-      });
-
-      // Show the selected slide and activate corresponding dot
-      slides[n].classList.add('active');
-      dots[n].classList.add('active');
-      dots[n].style.opacity = '1';
-
-      // Re-trigger animations
-      setTimeout(() => {
-        slides[n].querySelectorAll('.animate-fade-in').forEach(el => {
-          el.style.opacity = '1';
-        });
-      }, 100);
-
-      currentSlide = n;
-    }
-
-    function nextSlide() {
-      showSlide((currentSlide + 1) % slides.length);
-    }
-
-    // Add click event to dots
-    dots.forEach((dot, index) => {
-      dot.addEventListener('click', () => {
-        clearInterval(slideInterval);
-        showSlide(index);
-        startSlideshow();
-      });
-    });
-
-    // Start slideshow
-    function startSlideshow() {
-      slideInterval = setInterval(nextSlide, 6000);
-    }
-
-    startSlideshow();
-
-    // Back to Top Button
-    const backToTopButton = document.getElementById('back-to-top');
-
-    window.addEventListener('scroll', () => {
-      if (window.pageYOffset > 300) {
-        backToTopButton.classList.remove('hidden');
-      } else {
-        backToTopButton.classList.add('hidden');
+      function nextSlide() {
+        showSlide((currentSlide + 1) % slides.length);
       }
-    });
 
-    backToTopButton.addEventListener('click', () => {
-      window.scrollTo({
-        top: 0,
-        behavior: 'smooth'
+      // Add click event to dots
+      dots.forEach((dot, index) => {
+        dot.addEventListener('click', () => {
+          clearInterval(slideInterval);
+          showSlide(index);
+          startSlideshow();
+        });
       });
-    });
 
-    // Initialize animations for elements in view
-    function handleIntersection(entries, observer) {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('animate-fade-in');
-          observer.unobserve(entry.target);
+      // Start slideshow
+      function startSlideshow() {
+        slideInterval = setInterval(nextSlide, 6000);
+      }
+
+      startSlideshow();
+
+      // Back to Top Button
+      const backToTopButton = document.getElementById('back-to-top');
+
+      window.addEventListener('scroll', () => {
+        if (window.pageYOffset > 300) {
+          backToTopButton.classList.remove('hidden');
+        } else {
+          backToTopButton.classList.add('hidden');
         }
       });
-    }
 
-    const observer = new IntersectionObserver(handleIntersection, {
-      root: null,
-      rootMargin: '0px',
-      threshold: 0.1
-    });
+      backToTopButton.addEventListener('click', () => {
+        window.scrollTo({
+          top: 0,
+          behavior: 'smooth'
+        });
+      });
 
-    document.querySelectorAll('section > div > div > h2, section > div > div > p, .grid > div').forEach(el => {
-      el.style.opacity = '0';
-      observer.observe(el);
-    });
+      // Initialize animations for elements in view
+      function handleIntersection(entries, observer) {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('animate-fade-in');
+            observer.unobserve(entry.target);
+          }
+        });
+      }
+
+      const observer = new IntersectionObserver(handleIntersection, {
+        root: null,
+        rootMargin: '0px',
+        threshold: 0.1
+      });
+
+      document.querySelectorAll('.reveal').forEach(el => {
+        el.classList.add('active');
+
+        $('.hrServicesHeaderContainerHeader').on('click', function () {
+          $('.hrServicesHeaderContainer').toggleClass('hidden');
+        });
+        $('.digitalServicesHeaderContainerHeader').on('click', function () {
+          $('.digitalServicesHeaderContainer').toggleClass('hidden');
+        });
+        $('.corporateServicesHeaderContainerHeader').on('click', function () {
+          $('.corporateServicesHeaderContainer').toggleClass('hidden');
+        });
+      });
   </script>
   <script type="text/javascript">
-    function googleTranslateElementInit() {
-      new google.translate.TranslateElement({
-        pageLanguage: 'en',
-        includedLanguages: 'hi,en,mr,ur,gu,ta,te,kn', // customize your language list here
-        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
-      }, 'google_translate_element');
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement({
+          pageLanguage: 'en',
+          includedLanguages: 'hi,en,mr,ur,gu,ta,te,kn', // customize your language list here
+          layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+        }, 'google_translate_element');
+      }
     }
   </script>
   <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">

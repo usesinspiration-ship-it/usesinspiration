@@ -1,0 +1,28 @@
+User-agent: *
+Allow: /
+Disallow: /temp.html
+Disallow: /delete-account.html
+
+# Explicit AI Search & Answer Engine Crawlers Allowed for AI Overviews & Citations
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://usesinspiration.com/sitemap.xml

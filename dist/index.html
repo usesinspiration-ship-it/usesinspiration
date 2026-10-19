@@ -5,17 +5,111 @@
   <meta charset="UTF-8">
   <meta name="google-site-verification" content="6r4iwmYIDyOd7f_YYz6Hxfh1EQjsNwzSrkuTQvSWVwU" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>USES Inspiration Pvt. Ltd</title>
-  <meta property="og:title" content="USES Inspiration Pvt. Ltd">
-  <meta property="og:description" content="Universal Support for Enterprises and Services - We take care of you.">
+  <title>USES Inspiration Pvt. Ltd | Universal Support for Enterprises and Services</title>
+  <meta name="description" content="USES Inspiration Pvt. Ltd provides multi-disciplinary enterprise support in Mumbai: Corporate & business consulting, HR & recruitment solutions, and digital, web & app development services.">
+  <meta name="keywords" content="USES Inspiration, Universal Support for Enterprises and Services, business consulting Mumbai, HR services Mumbai, corporate registration, web and app development Mumbai, MSME support">
+  <link rel="canonical" href="https://usesinspiration.com/">
+
+  <meta property="og:title" content="USES Inspiration Pvt. Ltd | Universal Support for Enterprises and Services">
+  <meta property="og:description" content="Universal Support for Enterprises and Services - We take care of you. Comprehensive business consulting, HR solutions, and digital development.">
   <meta property="og:image" content="https://usesinspiration.com/assets/images/logo.jpg">
   <meta property="og:url" content="https://usesinspiration.com/">
   <meta property="og:type" content="website">
 
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="USES Inspiration Pvt. Ltd">
-  <meta name="twitter:description" content="Universal Support for Enterprises and Services - We take care of you.">
+  <meta name="twitter:title" content="USES Inspiration Pvt. Ltd | Universal Support for Enterprises and Services">
+  <meta name="twitter:description" content="Universal Support for Enterprises and Services - We take care of you. Comprehensive business consulting, HR solutions, and digital development.">
   <meta name="twitter:image" content="https://usesinspiration.com/assets/images/logo.jpg">
+
+  <!-- Schema.org JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://usesinspiration.com/#organization",
+        "name": "USES Inspiration Pvt. Ltd.",
+        "url": "https://usesinspiration.com/",
+        "logo": "https://usesinspiration.com/assets/images/logo.jpg",
+        "image": "https://usesinspiration.com/assets/images/logo.jpg",
+        "telephone": "+91-9123728383",
+        "email": "care@usesinspiration.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "3/B, 1st Floor, Asad Compound, Opp. Mukund Hospital, Andheri Kurla Road, Marol Pipeline",
+          "addressLocality": "Andheri East, Mumbai",
+          "addressRegion": "Maharashtra",
+          "postalCode": "400059",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 19.1136,
+          "longitude": 72.8697
+        },
+        "sameAs": [
+          "https://www.facebook.com/usesinspiration",
+          "https://www.linkedin.com/company/usesinspiration"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Enterprise, HR & Digital Services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Corporate & Business Consulting Services",
+                "url": "https://usesinspiration.com/about"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "HR & Medical Professional Recruitment",
+                "url": "https://usesinspiration.com/medical-professional-recruitment"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Custom Website Development",
+                "url": "https://usesinspiration.com/website-development"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Flutter Mobile App Development",
+                "url": "https://usesinspiration.com/flutter-app-development-company-mumbai"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Shopify Store Development",
+                "url": "https://usesinspiration.com/shopify-store-development"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Sales Executive & Field Sales Jobs in Andheri East, Mumbai",
+                "url": "https://usesinspiration.com/career"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+  </script>
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="shortcut icon" href="./assets/images/logo.jpg" type="image/x-icon">
   <link
@@ -81,6 +175,16 @@
         $(".eServicesHeaderContainer").addClass("hidden")
       });
 
+
+      $('.hrServicesHeaderContainerHeader').on('click', function() {
+        $('.hrServicesHeaderContainer').toggleClass('hidden');
+      });
+      $('.digitalServicesHeaderContainerHeader').on('click', function() {
+        $('.digitalServicesHeaderContainer').toggleClass('hidden');
+      });
+      $('.corporateServicesHeaderContainerHeader').on('click', function() {
+        $('.corporateServicesHeaderContainer').toggleClass('hidden');
+      });
     });
   </script>
   <script>
@@ -271,8 +375,9 @@
                   <a href="./medical-professional-recruitment.html"
                     class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Medical Professional
                     Recruitment</a>
-                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">General
-                    Recruitment</a>
+                  <a href="./career.html" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white font-medium">General
+                    Recruitment &amp; Jobs</a>
+                  <a href="./career.html" class="block px-4 py-1 text-xs text-gray-600 hover:bg-primary hover:text-white">↳ 🔥 Sales &amp; Field Jobs in Andheri</a>
                   <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Payroll
                     Management Service</a>
                   <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">HR
@@ -304,16 +409,22 @@
               </div>
 
               <div class="p-2 border-b border-gray-200">
-                <p class="font-medium text-primary digitalServicesHeaderContainerHeader">Digital Services</p>
-                <div class="digitalServicesHeaderContainer hidden">
-                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Graphic
-                    Designing</a>
-                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Digital
-                    Marketing</a>
-                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">App
-                    Development</a>
-                  <a href="#" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white">Website
-                    Development</a>
+                <p class="font-medium text-primary digitalServicesHeaderContainerHeader cursor-pointer flex justify-between items-center">
+                  <span>Tech & Digital Services</span>
+                  <svg class="h-3.5 w-3.5 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" /></svg>
+                </p>
+                <div class="digitalServicesHeaderContainer hidden pt-1 space-y-1">
+                  <a href="./website-development.html" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white font-medium">🌐 Custom Website Development</a>
+                  <a href="./affordable-website-development-mumbai.html" class="block px-4 py-1 text-xs text-gray-600 hover:bg-primary hover:text-white">↳ 💰 Affordable Vendor Websites (₹9,999)</a>
+                  <a href="./website-development-for-business.html" class="block px-4 py-1 text-xs text-gray-600 hover:bg-primary hover:text-white">↳ 🏢 Web Development for Business</a>
+                  <a href="./website-development-for-business-in-andheri.html" class="block px-4 py-1 text-xs text-gray-600 hover:bg-primary hover:text-white">↳ 📍 Web Development in Andheri</a>
+                  <a href="./best-web-development-companies-andheri-mumbai.html" class="block px-4 py-1 text-xs text-gray-600 hover:bg-primary hover:text-white">↳ 🏆 Best Web Companies (Andheri)</a>
+                  <a href="./app-development.html" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white font-medium">📱 Mobile App Development</a>
+                  <a href="./flutter-app-development-company-mumbai.html" class="block px-4 py-1 text-xs text-gray-600 hover:bg-primary hover:text-white">↳ 🚀 Flutter App Development</a>
+                  <a href="./mobile-app-development-cost-mumbai.html" class="block px-4 py-1 text-xs text-gray-600 hover:bg-primary hover:text-white">↳ 📊 Mumbai App Cost Guide</a>
+                  <a href="./shopify-store-development.html" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white font-medium">🛒 Shopify Store Development</a>
+                  <a href="./how-to-launch-shopify-store-mumbai.html" class="block px-4 py-1 text-xs text-gray-600 hover:bg-primary hover:text-white">↳ 📖 Mumbai Shopify Launch Guide</a>
+                  <a href="./ecommerce-website-development.html" class="block px-4 py-1 text-sm text-gray-700 hover:bg-primary hover:text-white font-medium">🛍️ E-Commerce Solutions</a>
                 </div>
               </div>
 
@@ -598,19 +709,26 @@
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
 
         <!-- HR Services -->
-        <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+        <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300 border-t-4 border-secondary">
           <div class="w-16 h-16 bg-tertiary rounded-full flex items-center justify-center mx-auto mb-4">
             <i class="fas fa-users text-primary text-2xl"></i>
           </div>
-          <h3 class="text-xl font-semibold text-primary mb-4 text-center">HR Services</h3>
-          <ul class="space-y-2 text-gray-700">
-            <li class="flex items-center">
-              <i class="fas fa-check-circle text-primary mr-2"></i>
-              Medical Professional Recruitment
+          <h3 class="text-xl font-semibold text-primary mb-4 text-center">HR &amp; Recruitment Services</h3>
+          <ul class="space-y-2.5 text-gray-700 text-sm">
+            <li>
+              <a href="./career.html" class="flex items-center hover:text-primary font-medium transition">
+                <i class="fas fa-check-circle text-secondary mr-2"></i> Sales Executive &amp; Field Jobs in Andheri
+              </a>
             </li>
-            <li class="flex items-center">
-              <i class="fas fa-check-circle text-primary mr-2"></i>
-              General Recruitment
+            <li>
+              <a href="./medical-professional-recruitment.html" class="flex items-center hover:text-primary font-medium transition">
+                <i class="fas fa-check-circle text-primary mr-2"></i> Medical Professional Recruitment
+              </a>
+            </li>
+            <li>
+              <a href="./career.html#whatsapp-resume-apply" class="flex items-center hover:text-primary font-medium transition">
+                <i class="fas fa-check-circle text-secondary mr-2"></i> General Recruitment (Send CV on WhatsApp)
+              </a>
             </li>
             <li class="flex items-center">
               <i class="fas fa-check-circle text-primary mr-2"></i>
@@ -618,11 +736,7 @@
             </li>
             <li class="flex items-center">
               <i class="fas fa-check-circle text-primary mr-2"></i>
-              HR Consulting Service
-            </li>
-            <li class="flex items-center">
-              <i class="fas fa-check-circle text-primary mr-2"></i>
-              Compliance Service
+              HR Consulting &amp; Compliance Service
             </li>
           </ul>
         </div>
@@ -657,32 +771,37 @@
           </ul>
         </div>
 
-        <!-- Digital Services -->
-        <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+        <!-- Digital & Tech Services -->
+        <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition duration-300 border-t-4 border-primary">
           <div class="w-16 h-16 bg-tertiary rounded-full flex items-center justify-center mx-auto mb-4">
             <i class="fas fa-laptop-code text-primary text-2xl"></i>
           </div>
-          <h3 class="text-xl font-semibold text-primary mb-4 text-center">Digital Services</h3>
-          <ul class="space-y-2 text-gray-700">
-            <li class="flex items-center">
-              <i class="fas fa-check-circle text-primary mr-2"></i>
-              Graphic Designing
+          <h3 class="text-xl font-semibold text-primary mb-4 text-center">Web & App Development</h3>
+          <ul class="space-y-2.5 text-gray-700 text-sm">
+            <li>
+              <a href="./website-development.html" class="flex items-center hover:text-primary font-medium transition">
+                <i class="fas fa-check-circle text-primary mr-2"></i> Custom Website Development
+              </a>
             </li>
-            <li class="flex items-center">
-              <i class="fas fa-check-circle text-primary mr-2"></i>
-              Digital Marketing
+            <li>
+              <a href="./affordable-website-development-mumbai.html" class="flex items-center hover:text-primary font-medium transition">
+                <i class="fas fa-check-circle text-secondary mr-2"></i> Affordable Vendor Websites (₹9,999)
+              </a>
             </li>
-            <li class="flex items-center">
-              <i class="fas fa-check-circle text-primary mr-2"></i>
-              App Development
+            <li>
+              <a href="./app-development.html" class="flex items-center hover:text-primary font-medium transition">
+                <i class="fas fa-check-circle text-primary mr-2"></i> Mobile App Development
+              </a>
             </li>
-            <li class="flex items-center">
-              <i class="fas fa-check-circle text-primary mr-2"></i>
-              Website Development
+            <li>
+              <a href="./flutter-app-development-company-mumbai.html" class="flex items-center hover:text-primary font-medium transition">
+                <i class="fas fa-check-circle text-secondary mr-2"></i> Flutter iOS & Android Apps
+              </a>
             </li>
-            <li class="flex items-center">
-              <i class="fas fa-check-circle text-primary mr-2"></i>
-              Social Media Management
+            <li>
+              <a href="./shopify-store-development.html" class="flex items-center hover:text-primary font-medium transition">
+                <i class="fas fa-check-circle text-primary mr-2"></i> Shopify Store Development
+              </a>
             </li>
           </ul>
         </div>
@@ -975,7 +1094,7 @@
               class="text-white hover:text-secondary transition duration-300">
               <i class="fab fa-linkedin-in text-xl"></i>
             </a>
-            <a href="https://wa.me/9123728383" target="_blank"
+            <a href="https://wa.me/919123728383" target="_blank"
               class="text-white hover:text-secondary transition duration-300">
               <i class="fab fa-whatsapp text-xl"></i>
             </a>
@@ -1024,31 +1143,52 @@
 
   <script>
     // Set current year in footer
-    document.getElementById('current-year').textContent = new Date().getFullYear();
+    const currentYearEl = document.getElementById('current-year');
+    if (currentYearEl) {
+      currentYearEl.textContent = new Date().getFullYear();
+    }
 
     // Mobile Menu Toggle
     const mobileMenuButton = document.getElementById('mobile-menu-button');
     const mobileMenu = document.getElementById('mobile-menu');
-    const mobileMenuContent = mobileMenu.querySelector('.space-y-1');
+    const mobileMenuContent = mobileMenu ? mobileMenu.querySelector('.space-y-1') : null;
 
-    mobileMenuButton.addEventListener('click', () => {
-      mobileMenu.classList.toggle('hidden');
-    });
+    if (mobileMenuButton && mobileMenu) {
+      mobileMenuButton.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
 
     // Generate Mobile Menu Accordions
     const menuStructure = [
       {
         title: 'About Us',
         items: [
-          { title: 'About Us', link: "./about.html" }, { title: 'Vision & Mission', link: "./about.html#vision" }, { title: 'Founder & Chief Mentor', link: "./about.html#leadership" }, { title: 'Inspirations', link: "./about.html#'Inspirations'" },
-          { title: 'Mentors & Advisors', link: "./about.html#mentorsteam" }, { title: 'Director Desk', link: "./about.html#directorsdesk" }, { title: 'Leadership Team', link: "./about.html#leadershipteam" }, { title: 'Management Team', link: "./about.html#managementteam" }, { title: 'Execution Team', link: "./about.html#executionteam" }, { title: 'Associate Team', link: "./about.html#associateteam" }
+          { title: 'About Us', link: "./about.html" },
+          { title: 'Vision & Mission', link: "./about.html#vision" },
+          { title: 'Founder & Chief Mentor', link: "./about.html#leadership" },
+          { title: 'Inspirations', link: "./about.html#inspirations" },
+          { title: 'Mentors & Advisors', link: "./about.html#mentorsteam" },
+          { title: 'Director Desk', link: "./about.html#directorsdesk" },
+          { title: 'Leadership Team', link: "./about.html#leadershipteam" },
+          { title: 'Management Team', link: "./about.html#managementteam" },
+          { title: 'Execution Team', link: "./about.html#executionteam" },
+          { title: 'Associate Team', link: "./about.html#associateteam" }
         ]
       },
       {
         title: 'Associations',
         items: [
-          { title: 'Founders Club', link: "./foundersclub.html" }, { title: 'Associations', link: "./associations.html" }, { title: 'Sales and Business Development Clients', link: "#" },
-          { title: 'Supporting Social Organizations', link: "#" }, { title: 'Our Network', link: "#" }
+          { title: 'Founders Club', link: "./foundersclub.html" },
+          { title: 'Associations', link: "./associations.html" },
+          { title: 'Sales and Business Development Clients', link: "#" },
+          { title: 'Supporting Social Organizations', link: "#" },
+          { title: 'Join through Facebook', link: "https://www.facebook.com/share/rpLegncD62Wj8Vp8/?mibextid=K35XfP" },
+          { title: 'Join through WhatsApp', link: "https://chat.whatsapp.com/LSa0ZF7bUfbJrQnlvH458P" },
+          { title: 'Sales Partners', link: "#" },
+          { title: 'Retailing Partners', link: "#" },
+          { title: 'PTP', link: "#" },
+          { title: 'Freelance Partners', link: "#" }
         ]
       },
       {
@@ -1057,55 +1197,80 @@
           {
             title: 'HR Services',
             items: [
-              { title: 'Medical Professional Recruitment', link: "./medical-professional-recruitment.html" }, { title: 'General Recruitment', link: "#" }, { title: 'Payroll Management Service', link: "#" },
-              { title: 'HR Consulting Service', link: "#" }, { title: 'Compliance Service', link: "#" }, { title: 'HR Audit Service', link: "#" }
+              { title: 'Medical Professional Recruitment', link: "./medical-professional-recruitment.html" },
+              { title: 'General Recruitment', link: "#" },
+              { title: 'Payroll Management Service', link: "#" },
+              { title: 'HR Consulting Service', link: "#" },
+              { title: 'Compliance Service', link: "#" },
+              { title: 'HR Audit Service', link: "#" }
             ]
           },
           {
             title: 'Corporate Services',
             items: [
-              { title: 'Registration and Incorporation', link: "#" }, { title: 'Taxation Services', link: "#" }, { title: 'Ecommerce Services', link: "#" },
-              { title: 'Compliance and Due Diligence', link: "#" }, { title: 'Business Analysis', link: "#" }, { title: 'Accounting Services', link: "#" }
+              { title: 'Registration and Incorporation', link: "#" },
+              { title: 'Taxation Services', link: "#" },
+              { title: 'Ecommerce Services', link: "#" },
+              { title: 'Compliance and Due Diligence', link: "#" },
+              { title: 'Business Analysis', link: "#" },
+              { title: 'Accounting Services', link: "#" }
             ]
           },
           {
-            title: 'Digital Services',
+            title: 'Tech & Digital Services',
             items: [
-              { title: 'Graphic Designing', link: "#" }, { title: 'Digital Marketing', link: "#" }, { title: 'App Development', link: "#" }, { title: 'Website Development', link: "#" }
+              { title: '🌐 Custom Website Development', link: "./website-development.html" },
+              { title: '💰 Affordable Vendor Websites (₹9,999)', link: "./affordable-website-development-mumbai.html" },
+              { title: '🏢 Web Development for Business', link: "./website-development-for-business.html" },
+              { title: '📍 Web Development in Andheri', link: "./website-development-for-business-in-andheri.html" },
+              { title: '🏆 Best Web Companies (Andheri)', link: "./best-web-development-companies-andheri-mumbai.html" },
+              { title: '📱 Mobile App Development', link: "./app-development.html" },
+              { title: '🚀 Flutter App Development', link: "./flutter-app-development-company-mumbai.html" },
+              { title: '📊 Mumbai App Cost Guide', link: "./mobile-app-development-cost-mumbai.html" },
+              { title: '🛒 Shopify Store Development', link: "./shopify-store-development.html" },
+              { title: '📖 Mumbai Shopify Launch Guide', link: "./how-to-launch-shopify-store-mumbai.html" },
+              { title: '🛍️ E-Commerce Solutions', link: "./ecommerce-website-development.html" }
             ]
-          },
-          {
-            title: 'Credit Consulting',
-            items: []
-          },
-          {
-            title: 'E-Services',
-            items: []
           }
         ],
         items: [
-          { title: 'Business Development Consultant', link: "#" }, { title: 'Sales Channel Development and Management', link: "#" },
-          { title: 'Marketing and Advertisements', link: "#" }, { title: 'Support for Social Cause', link: "#" }
+          { title: 'Business Development Consultant', link: "#" },
+          { title: 'Sales Channel Development and Management', link: "#" },
+          { title: 'Marketing and Advertisements', link: "#" },
+          { title: 'Support for Social Cause', link: "#" }
         ]
       },
       {
         title: 'Allied Services',
         items: [
-          { title: 'E-Commerce', link: "#" }, { title: 'Social Initiative Support', link: "#" }, { title: 'News & Media', link: "#" },
-          { title: 'Real Estate', link: "#" }, { title: 'Construction', link: "#" }, { title: 'Event & Travel', link: "#" }, { title: 'Legal Services & PMC', link: "#" }
+          { title: 'E-Commerce', link: "#" },
+          { title: 'Social Initiative Support', link: "#" },
+          { title: 'News & Media', link: "#" },
+          { title: 'Real Estate', link: "#" },
+          { title: 'Construction', link: "#" },
+          { title: 'Event & Travel', link: "#" },
+          { title: 'Legal Services & PMC', link: "#" }
         ]
       },
       {
-        title: 'Let\'s Enterprise',
+        title: "Let's Enterprise",
         items: [
-          { title: 'Let\'s Enterprise', link: "./letsenterprise.html" }, { title: 'Join through Facebook', link: "https://www.facebook.com/share/rpLegncD62Wj8Vp8/?mibextid=K35XfP" }, { title: "'Join through WhatsApp'", link: "https://chat.whatsapp.com/LSa0ZF7bUfbJrQnlvH458P" }, { title: 'Sales Partners', link: "#" },
-          { title: 'Retailing Partners', link: "#" }, { title: 'PTP', link: "#" }, { title: 'Freelance Partners', link: "#" }
+          { title: "Let's Enterprise", link: "./letsenterprise.html" },
+          { title: 'Join through Facebook', link: "https://www.facebook.com/share/rpLegncD62Wj8Vp8/?mibextid=K35XfP" },
+          { title: 'Join through WhatsApp', link: "https://chat.whatsapp.com/LSa0ZF7bUfbJrQnlvH458P" },
+          { title: 'Sales Partners', link: "#" },
+          { title: 'Retailing Partners', link: "#" },
+          { title: 'PTP', link: "#" },
+          { title: 'Freelance Partners', link: "#" }
         ]
       },
       {
         title: 'Initiatives',
         items: [
-          { title: 'USES Foundation', link: "https://usesfoundation.org/" }, { title: 'IBN', link: "./ibn.html" }, { title: 'Anginat Activities', link: "https://anginatactivities.com/" }, { title: 'REPA', link: "https://chat.whatsapp.com/CKVzEylIG9qDegHfVgHFBj" }
+          { title: 'USES Foundation', link: "https://usesfoundation.org/" },
+          { title: 'IBN', link: "https://www.ibnspace.com" },
+          { title: 'Anginat Activities', link: "https://anginatactivities.com/" },
+          { title: 'REPA', link: "https://chat.whatsapp.com/CKVzEylIG9qDegHfVgHFBj" }
         ]
       },
       {
@@ -1119,82 +1284,96 @@
     ];
 
     // Build mobile menu
-    menuStructure.forEach((section, sectionIndex) => {
-      const sectionDiv = document.createElement('div');
-      sectionDiv.className = 'py-2';
+    if (mobileMenuContent) {
+      mobileMenuContent.innerHTML = '';
+      menuStructure.forEach(section => {
+        const sectionDiv = document.createElement('div');
+        sectionDiv.className = 'py-1 border-b border-gray-100 last:border-b-0';
 
-      // Create section header
-      if (section.link) {
-        const link = document.createElement('a');
-        link.href = section.link;
-        link.className = 'block px-4 py-2 text-base font-medium text-primary hover:bg-gray-100';
-        link.textContent = section.title;
-        sectionDiv.appendChild(link);
-      } else {
-        const header = document.createElement('button');
-        header.className = 'flex justify-between items-center w-full px-4 py-2 text-base font-medium text-primary hover:bg-gray-100 focus:outline-none';
-        header.innerHTML = `
-          ${section.title}
-          <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transform transition-transform" viewBox="0 0 20 20" fill="currentColor">
-            <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
-          </svg>
-        `;
+        if (section.link) {
+          const link = document.createElement('a');
+          link.href = section.link;
+          link.className = 'block px-4 py-2 text-base font-medium text-primary hover:bg-gray-50 rounded';
+          link.textContent = section.title;
+          sectionDiv.appendChild(link);
+        } else {
+          const header = document.createElement('button');
+          header.type = 'button';
+          header.className = 'flex justify-between items-center w-full px-4 py-2 text-base font-medium text-primary hover:bg-gray-50 focus:outline-none rounded transition';
+          header.innerHTML = `
+            <span>${section.title}</span>
+            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 transform transition-transform duration-200 text-gray-400" viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          `;
 
-        // Create content div (initially hidden)
-        const contentDiv = document.createElement('div');
-        contentDiv.className = 'hidden mt-1 pl-4';
+          const contentDiv = document.createElement('div');
+          contentDiv.className = 'hidden mt-1 pl-3 space-y-1';
 
-        // Add groups if present
-        if (section.groups) {
-          section.groups.forEach(group => {
-            const groupDiv = document.createElement('div');
-            groupDiv.className = 'py-2';
+          if (section.groups) {
+            section.groups.forEach(group => {
+              if (group.items && group.items.length > 0) {
+                const groupDiv = document.createElement('div');
+                groupDiv.className = 'py-1';
 
-            const groupHeader = document.createElement('div');
-            const subGroupDiv = document.createElement('div');
-            subGroupDiv.className = `${(group.title == "HR Services") ? "hrServicesHeaderContainer" : group.title == "Corporate Services" ? "corporateServicesHeaderContainer" : group.title == "Digital Services" ? "digitalServicesHeaderContainer" : group.title == "Credit Consulting" ? "creditConsultingHeaderContainer" : "eServicesHeaderContainer"} hidden`;
-            groupHeader.className = `px-4 py-1 text-sm font-semibold text-secondary ${(group.title == "HR Services") ? "hrServicesHeaderContainerHeader" : group.title == "Corporate Services" ? "corporateServicesHeaderContainerHeader" : group.title == "Digital Services" ? "digitalServicesHeaderContainerHeader" : group.title == "Credit Consulting" ? "creditConsultingHeaderContainerHeader" : "eServicesHeaderContainerHeader"}`;
-            groupHeader.textContent = group.title;
-            groupDiv.appendChild(groupHeader);
+                const groupHeader = document.createElement('button');
+                groupHeader.type = 'button';
+                groupHeader.className = 'flex justify-between items-center w-full px-3 py-1.5 text-sm font-semibold text-secondary hover:text-primary focus:outline-none rounded hover:bg-gray-50 transition';
+                groupHeader.innerHTML = `
+                  <span>${group.title}</span>
+                  <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 transform transition-transform duration-200 text-secondary" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+                  </svg>
+                `;
 
-            group.items.forEach(item => {
+                const subGroupDiv = document.createElement('div');
+                subGroupDiv.className = 'hidden pl-3 space-y-1 border-l-2 border-secondary/30 ml-2 my-1';
+
+                group.items.forEach(item => {
+                  const link = document.createElement('a');
+                  link.href = item.link;
+                  link.className = 'block px-3 py-1 text-sm text-gray-700 hover:text-primary hover:bg-gray-50 rounded transition';
+                  link.textContent = item.title;
+                  subGroupDiv.appendChild(link);
+                });
+
+                groupHeader.addEventListener('click', (e) => {
+                  e.stopPropagation();
+                  const icon = groupHeader.querySelector('svg');
+                  icon.classList.toggle('rotate-180');
+                  subGroupDiv.classList.toggle('hidden');
+                });
+
+                groupDiv.appendChild(groupHeader);
+                groupDiv.appendChild(subGroupDiv);
+                contentDiv.appendChild(groupDiv);
+              }
+            });
+          }
+
+          if (section.items) {
+            section.items.forEach(item => {
               const link = document.createElement('a');
               link.href = item.link;
-              link.className = 'block px-4 py-1 text-sm text-gray-700 hover:text-primary';
+              link.className = 'block px-3 py-1.5 text-sm text-gray-700 hover:text-primary hover:bg-gray-50 rounded transition';
               link.textContent = item.title;
-
-              subGroupDiv.appendChild(link);
-              groupDiv.appendChild(subGroupDiv);
+              contentDiv.appendChild(link);
             });
+          }
 
-            contentDiv.appendChild(groupDiv);
+          header.addEventListener('click', () => {
+            const icon = header.querySelector('svg');
+            icon.classList.toggle('rotate-180');
+            contentDiv.classList.toggle('hidden');
           });
+
+          sectionDiv.appendChild(header);
+          sectionDiv.appendChild(contentDiv);
         }
 
-        // Add direct items
-        if (section.items) {
-          section.items.forEach(item => {
-            const link = document.createElement('a');
-            link.href = item.link;
-            link.className = 'block px-4 py-2 text-sm text-gray-700 hover:text-primary';
-            link.textContent = item.title;
-            contentDiv.appendChild(link);
-          });
-        }
-
-        // Add toggle functionality
-        header.addEventListener('click', () => {
-          const icon = header.querySelector('svg');
-          icon.classList.toggle('rotate-180');
-          contentDiv.classList.toggle('hidden');
-        });
-
-        sectionDiv.appendChild(header);
-        sectionDiv.appendChild(contentDiv);
-      }
-
-      mobileMenuContent.appendChild(sectionDiv);
-    });
+        mobileMenuContent.appendChild(sectionDiv);
+      });
+    }
 
     // Banner Carousel
     const slides = document.querySelectorAll('.banner-slide');
@@ -1209,7 +1388,7 @@
 
         // Reset animation for text elements
         slide.querySelectorAll('.animate-fade-in').forEach(el => {
-          el.style.opacity = '0';
+          // el.style.opacity = '0';
           void el.offsetWidth; // Trigger reflow
         });
       });
@@ -1290,7 +1469,7 @@
     });
 
     document.querySelectorAll('section > div > div > h2, section > div > div > p, .grid > div').forEach(el => {
-      el.style.opacity = '0';
+      // el.style.opacity = '0';
       observer.observe(el);
     });
   </script>

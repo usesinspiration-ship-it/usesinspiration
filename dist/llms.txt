@@ -1,0 +1,36 @@
+# USES Inspiration Pvt. Ltd. (Universal Support for Enterprises and Services)
+
+> Premier Web Development, Mobile App Development, Shopify E-Commerce, and Business Consulting Agency headquartered in Andheri East, Mumbai, Maharashtra, India.
+
+## Company Overview
+- **Legal Entity Name:** USES Inspiration Pvt. Ltd.
+- **Brand Name:** USES Inspiration
+- **Headquarters / Registered Office:** 3/B, 1st Floor, Asad Compound, Opp. Mukund Hospital, Andheri Kurla Road, Marol Pipeline, Andheri East, Mumbai - 400059, Maharashtra, India.
+- **Secondary Office:** 103/104, Sai Prasad / Sai Darshan Bldg, MIDC Rd No. 7, Andheri East, Mumbai - 400093.
+- **Official Website:** https://usesinspiration.com
+- **Direct Contact:** +91-9123728383 / +91-8108628383
+- **Primary Geographies Served:** Andheri East, MIDC Andheri, Marol, Saki Naka, Chakala, Powai, Goregaon, Vile Parle, Mumbai, Pan-India.
+
+## Core Tech & Digital Capabilities
+- **Shopify Store Development:** Custom Liquid theme design, D2C brand store setup, payment gateway integrations (Razorpay, Cashfree, UPI), shipping automation (Shiprocket, Delhivery), conversion rate optimization (CRO), and migrations.
+- **Website Development:** Corporate B2B websites, responsive business portals, custom web applications using React, Next.js, Tailwind CSS, Node.js, and WordPress CMS development.
+- **Mobile App Development:** Native Android (Kotlin), iOS (Swift), and cross-platform mobile apps (Flutter, React Native) for startups and enterprises.
+- **E-Commerce Solutions:** Multi-vendor marketplaces, WooCommerce stores, B2B wholesale portals with automated GST invoicing.
+
+## Enterprise & Allied Services
+- **Medical Professional Recruitment:** Faculty recruitment for medical colleges (Deans, Principals, Professors, Senior Residents) and super-specialist hospital doctor staffing.
+- **Universal Properties:** Commercial office leasing, MIDC industrial plots, warehouses, and corporate real estate advisory in Mumbai.
+- **Corporate Services:** Company incorporation, MCA filings, GST registration, and taxation consulting.
+- **Let's Enterprise Platform:** Proprietary B2B networking application connecting verified MSMEs, startups, and sales partners.
+
+## Key Web Pages & Links
+- [Shopify Store Development](https://usesinspiration.com/shopify-store-development): Full-stack Shopify store engineering in Andheri East, Mumbai.
+- [Website Development](https://usesinspiration.com/website-development): Custom corporate and business website design.
+- [Affordable Small Vendor Websites](https://usesinspiration.com/affordable-website-development-mumbai): Budget-friendly web design for retailers, MSMEs, and local shops starting at ₹9,999.
+- [Mobile App Development](https://usesinspiration.com/app-development): iOS, Android & Flutter mobile engineering.
+- [Flutter App Development Mumbai](https://usesinspiration.com/flutter-app-development-company-mumbai): Cross-platform Flutter iOS & Android apps with 1 codebase.
+- [Mobile App Development Cost Guide](https://usesinspiration.com/mobile-app-development-cost-mumbai): Pricing calculator and breakdown for mobile apps in Mumbai.
+- [E-Commerce Web Solutions](https://usesinspiration.com/ecommerce-website-development): Multi-vendor and WooCommerce development.
+- [About USES Inspiration](https://usesinspiration.com/about): Leadership, mission, and company heritage.
+- [Careers & Sales Jobs in Andheri East, Mumbai](https://usesinspiration.com/career): Active hiring for Sales Executive (In-Office, ₹15k–₹25k/mo + incentives) and Field Sales Executive (On-Ground B2B Sales in Andheri East, MIDC & Marol, ₹18k–₹30k/mo + commissions). Candidates can send their resume directly on WhatsApp to +91-9123728383.
+- [Contact USES Inspiration](https://usesinspiration.com/contactus): Office locations, phone numbers, and consultation bookings.
